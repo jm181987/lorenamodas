@@ -1,3 +1,4 @@
+from branding import assets, metadata
 import base64, html, json, os, re, secrets, time
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -37,6 +38,8 @@ def render(d):
     return re.sub(r'\{\{([^{}]+)\}\}', lambda m:values[m[1]], d['modelo'])
 
 def validate(d):
+    if d.get('Imagem social','').strip() and not d['Imagem social'].strip().startswith('https://'):
+        raise ValueError
     for k in ['WhatsApp','Instagram','Grupo VIP','Créditos']:
         if not d[k].startswith('https://'): raise ValueError
     if not d['TAMANHOS'] or any(not re.fullmatch(r'[\w /.-]{1,20}',t) for t in d['TAMANHOS']):
@@ -60,7 +63,7 @@ class Site(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header('Content-Type',mime)
         self.send_header('Content-Length',str(len(body)))
-        self.send_header('Cache-Control','public,max-age=31536000,immutable' if mime=='image/jpeg' else 'no-store')
+        self.send_header('Cache-Control','public,max-age=31536000,immutable' if mime=='image/jpeg' and self.path.startswith('/media/') else 'no-store')
         self.send_header('X-Content-Type-Options','nosniff')
         self.send_header('X-Frame-Options','DENY')
         self.end_headers()
@@ -68,6 +71,9 @@ class Site(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path=self.path.split('?')[0]
+        if path in assets:
+            body,mime=assets[path]
+            return self.reply(body,200,mime)
         if path in ('/admin','/admin/'):
             return self.reply(Path('admin.html').read_text(),200,'text/html')
         if re.fullmatch('/media/[0-9a-f]{16}',path) and Path(path[1:]).is_file():
@@ -76,7 +82,12 @@ class Site(BaseHTTPRequestHandler):
             query('SELECT 1')
             return self.reply('ok')
         if path=='/':
-            return self.reply(render(json.loads(query('SELECT doc FROM lorena_site WHERE id=1')[0])),200,'text/html')
+            doc=json.loads(query('SELECT doc FROM lorena_site WHERE id=1')[0])
+            try:
+                page=metadata(render(doc),doc,self.headers.get('Host',''))
+            except ValueError:
+                return self.reply('Invalid request',400)
+            return self.reply(page,200,'text/html')
         self.reply('404',404)
     do_HEAD=do_GET
 
