@@ -1,116 +1,333 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.svg"><title>Lorena Modas · Administração</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#faf7f4;color:#322428;font:16px system-ui}header,main,form{max-width:1080px;margin:auto;padding:22px}form{max-width:410px;margin:14vh auto}h1,h2{font:normal 32px Georgia;margin:0 0 18px}i{color:#a1435d}button,input,textarea,select{font:inherit;border:1px solid #d9cfc9;border-radius:8px;padding:11px;background:white;color:inherit;max-width:100%}input,textarea{width:100%;margin-top:6px}button,select{cursor:pointer}button:hover,button.primary{background:#702e42;color:white}header{position:sticky;top:0;background:#faf7f4;z-index:1;border-bottom:1px solid #ded4cf}nav{display:flex;flex-wrap:wrap;gap:7px}label{display:block;font-size:14px;margin:14px 0}article{background:white;border:1px solid #e1d9d5;border-radius:16px;padding:20px;margin:16px 0}img{display:block;width:130px;max-height:190px;object-fit:contain;margin:10px 0}dialog{width:95vw;height:95vh;border:0}iframe{width:100%;height:90%;border:0}output{display:block;color:#99264a;margin-top:9px}textarea.code{font:14px monospace;height:60vh}summary{font-weight:600;cursor:pointer;padding:8px}small{color:#765d65}
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--ink:#291e21;--muted:#736569;--wine:#803c4a;--line:#e7deda;--paper:#faf8f6;--pink:#f5e6e2}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+button,input,select,textarea,a{font:inherit;color:inherit}button,a{cursor:pointer}button,a.link{border:1px solid var(--line);background:white;border-radius:10px;padding:10px 16px;font-size:14px;font-weight:600;text-decoration:none}
+button:hover,a.link:hover{border-color:var(--wine);color:var(--wine)}button:disabled{opacity:.52;cursor:default}.primary,.primary:hover{background:var(--wine);color:white;border-color:var(--wine)}.primary:hover{background:#602734}
+:focus-visible{outline:3px solid #c97e67;outline-offset:2px}
+h1,h2,h3,p{margin:0}h1,.brand{font:normal 34px/1.18 Georgia,serif;letter-spacing:-1px}h2{font-size:19px}h3{font-size:16px}p,small{color:var(--muted)}small{font-size:13px}i{color:#ac5e60}
+form,.panel,.card{border:1px solid var(--line);background:white;border-radius:18px}
+form{width:min(410px,92vw);margin:12vh auto;padding:36px;box-shadow:0 12px 44px #3219210a}form img{width:54px;margin-bottom:20px}form button{width:100%}form label{margin:24px 0}form output,.error{color:#a02236}
+#app{display:grid;grid-template-columns:232px minmax(0,1fr)}
+aside{position:sticky;top:0;height:100dvh;overflow:auto;background:#24191c;color:white;padding:26px 16px;scrollbar-width:thin;scrollbar-color:#62444b transparent}
+.brand{font-size:26px;padding:0 10px}.brand i{color:#e9b8a4}aside a{display:block;margin:6px 10px;text-decoration:none;color:#e9cfc7;font-size:13px}
+aside b,.eyebrow{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+aside b{margin:23px 12px 7px;color:#d6aba3}aside button{border:0;text-align:left;width:100%;background:none;color:#f1e8e6;font-weight:450;padding:8px 12px}
+aside button:hover{background:#423035;color:white}aside button.active{background:#f2d6cd;color:#3a2026;font-weight:650}
+aside span{float:right;font-size:12px;opacity:.85}
+header,.row,.tools,.foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{position:sticky;top:0;background:#fff;z-index:3;border-bottom:1px solid var(--line);padding:15px clamp(16px,3vw,48px)}
+header output{flex:1;font-size:14px;color:#38624e;font-weight:550}header output.dirty{color:#905323}header output.error{color:#a02236}
+#toggle,#shade{display:none}main{margin:auto;max-width:1520px;padding:32px clamp(16px,3vw,48px) 80px}
+.row{justify-content:space-between}.eyebrow{color:var(--wine);margin-bottom:6px}h1{overflow-wrap:anywhere}h1+p{margin-top:7px}
+.tools{margin:24px 0 16px}.tools input{flex:1;min-width:180px}.tools select{width:auto;max-width:100%}
+label{display:block;font-size:14px;font-weight:600;min-width:0}
+input,select,textarea{display:block;border:1px solid #dcd2cf;padding:11px 13px;background:white;border-radius:9px;font-size:16px;font-weight:400;min-width:0;width:100%}
+label input,label textarea,label select{margin-top:6px}textarea{resize:vertical;min-height:94px}.code{font:14px monospace;height:60vh}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(215px,100%),1fr));gap:18px}
+.card{overflow:hidden;text-align:left;padding:0;display:flex;flex-direction:column;transition:box-shadow .16s}
+.card:hover{box-shadow:0 6px 18px #3b222313}.card img{aspect-ratio:4/5;width:100%;object-fit:cover;object-position:50% 30%;background:#eee8e4}
+.info{padding:15px;width:100%;display:flex;flex-direction:column;gap:6px;flex:1;overflow-wrap:anywhere}.info strong{font-size:16px;line-height:1.35;margin-bottom:6px}.info .row{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}.edit{color:var(--wine)}
+.panel{margin-top:20px;padding:24px;display:grid;gap:17px;min-width:0}.split{display:grid;grid-template-columns:minmax(210px,2fr) minmax(0,3fr);gap:28px}.fields{display:grid;align-content:start;gap:16px;min-width:0}
+.photo{display:grid;gap:10px;min-width:0;align-content:start}.photo img{display:block;width:100%;height:clamp(220px,32vw,420px);object-fit:contain;background:#f5f1ee;border-radius:12px}.photo button{background:var(--pink);border-color:#e2bab3;color:#722e3a}.photo small{overflow-wrap:anywhere}
+summary{cursor:pointer;font-size:14px;color:var(--wine)}.foot{border-top:1px solid var(--line);padding-top:18px}.danger{color:#99293e;margin-left:auto}
+dialog{border:0;padding:12px;border-radius:16px;width:96vw;height:94dvh}dialog::backdrop{background:#201319ad}iframe{border:0;width:100%;height:calc(100% - 56px);margin-top:10px}
+@media(max-width:940px){
+#app{display:block}aside{display:none;position:fixed;left:0;z-index:6;width:min(300px,85vw)}#toggle,.open aside{display:block}.open #shade{display:block;position:fixed;inset:0;background:#25181c88;z-index:5;border:0;border-radius:0}
+}
+@media(max-width:660px){
+header{gap:7px;padding:10px 14px}header output{order:4;flex-basis:100%;font-size:13px}#toggle{margin-right:auto}button{padding:10px 12px}
+main{padding-top:22px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.info{padding:11px}.info strong{font-size:14px}.info .row{gap:5px;font-size:13px}.split{grid-template-columns:1fr}.panel{padding:16px}h1{font-size:29px}.tools input{flex-basis:100%}.tools select{flex:1}.photo img{height:275px}.danger{margin-left:0}
+}
 </style>
-<form><h1>Lorena <i>Modas</i></h1>Administração da loja<label>Senha<input type=password autocomplete=current-password required></label><button class=primary>Entrar</button><output></output></form>
-<div hidden id=app><header><nav><select aria-label="Seção"></select><button id=preview>Visualizar</button><button class=primary id=publish>Publicar</button><button id=restore>Versão anterior</button><button id=exit>Sair</button></nav><output></output></header><main></main></div>
-<dialog><button onclick="this.parentNode.close()">Voltar à edição</button><iframe sandbox="allow-scripts" title="Prévia"></iframe></dialog>
+<form><img src="/favicon.svg" alt=""><h1>Lorena <i>Modas</i></h1><p>Painel da loja</p><label>Senha de acesso<input type=password autocomplete=current-password required></label><button class=primary>Entrar no painel</button><output role=alert></output></form>
+<div id=app hidden><button id=shade aria-label="Fechar menu"></button><aside><div class=brand>Lorena <i>Modas</i></div><a href="/" target="_blank" rel="noopener">Abrir loja &#8599;&#xfe0e;</a><nav></nav><b>Minha conta</b><button id=restore>Versão anterior</button><button id=exit>Sair</button></aside>
+<div><header><button id=toggle aria-expanded=false>☰ Menu</button><output role=status></output><button id=preview>Ver prévia</button><button class=primary id=publish>Publicar</button></header><main></main></div></div>
+<dialog><div class=row><strong>Prévia da loja</strong><button onclick="this.closest('dialog').close()">Voltar à edição</button></div><iframe sandbox="allow-scripts" title="Prévia"></iframe></dialog>
 <script>
-const $=s=>document.querySelector(s), menu=$('select'), main=$('main')
-let token,d,rev,dirty=false,pending=0
-function note(msg){$(token&&d?'header output':'form output').textContent=msg}
-function changed(){dirty=true;note('Alterações ainda não publicadas')}
-window.onbeforeunload=e=>{if(dirty)e.preventDefault()}
+const $=s=>document.querySelector(s),main=$('main'),menu=$('nav')
+let token,d,rev,dirty=false,pending=0,busy=false,section='Produtos',search='',category='',editing=null
+const names={Produtos:'Produtos',Galeria:'Fotos do Instagram',Abertura:'Tela de abertura',Menu:'Menu e logo',Capa:'Capa',colecoes:'Coleções',loja:'Vitrine',sobre:'Sobre a loja',vip:'Grupo VIP',galeria:'Título do Instagram',contato:'Contato',Rodapé:'Rodapé',Sacola:'Sacola',config:'Links e divulgação',catalog:'Categorias e tamanhos',code:'Código da loja'}
+function el(parent,tag,text='',cls=''){
+ const n=document.createElement(tag);n.textContent=text;n.className=cls;parent.append(n);return n
+}
+function button(parent,title,fn,cls=''){
+ const n=el(parent,'button',title,cls);n.type='button';n.onclick=fn;return n
+}
+function note(msg='',error=false){
+ const out=$(d?'header output':'form output')
+ out.className=error?'error':dirty?'dirty':''
+ out.textContent=msg||(dirty?'Rascunho nesta aba · publique antes de sair':'Publicado · versão '+rev)
+ $('#publish').disabled=busy||!!pending||!dirty
+ $('#preview').disabled=busy||!!pending
+}
+function changed(msg){dirty=true;note(msg)}
+window.onbeforeunload=e=>{if(dirty||pending)e.preventDefault()}
 async function request(path,body={}){
- try{
-  if(pending)throw Error('Aguarde o envio das imagens')
-  const res=await fetch('/'+path,{method:'POST',headers:{'X-Admin':token,'Content-Type':'application/json'},body:JSON.stringify(body)})
-  const text=await res.text()
-  if(!res.ok)throw Error(text.slice(0,180))
-  return text
- }catch(e){note(e.message);throw e}
+ if(pending)throw Error('Aguarde a leitura das fotos.')
+ const payload=JSON.stringify(body)
+ if(new Blob([payload]).size>24000000)throw Error('A edição ultrapassou 24 MB. Use fotos menores ou links de imagens.')
+ const res=await fetch('/'+path,{method:'POST',headers:{'X-Admin':token,'Content-Type':'application/json'},body:payload})
+ const text=await res.text()
+ if(!res.ok)throw Error(res.status===413?'Arquivo grande demais para o servidor. Tente uma foto menor.':text.slice(0,200))
+ return text
 }
-function el(parent,tag,text=''){
- const n=document.createElement(tag);parent.append(n);n.textContent=text;return n
+async function action(message,fn){
+ if(busy||pending)return
+ busy=true;note(message);$('form button').disabled=true;main.inert=true;$('aside').inert=true
+ try{await fn();busy=false;note()}catch(e){busy=false;note(e.message,true)}
+ finally{$('form button').disabled=false;main.inert=false;$('aside').inert=false}
 }
-function button(parent,title,fn){el(parent,'button',title).onclick=fn}
-async function load(path){
- const data=JSON.parse(await request(path))
- ;[rev,d]=data
- $('form').hidden=true;$('#app').hidden=false
+function drawer(show){$('#app').classList.toggle('open',show);$('#toggle').setAttribute('aria-expanded',show)}
+$('#toggle').onclick=()=>drawer(true);$('#shade').onclick=()=>drawer(false)
+document.addEventListener('keydown',e=>{if(e.key==='Escape')drawer(false)})
+function navigation(){
  menu.replaceChildren()
- for(const section of ['Produtos','Galeria','Configurações',...new Set(Object.values(d.campos).map(f=>f[0])),'Modelo HTML'])el(menu,'option',section)
- draw()
- if(path==='previous')changed()
- else note('Versão '+rev)
+ const sections=[...new Set(Object.values(d.campos).map(f=>f[0]))]
+ for(const [title,keys] of [['Catálogo',['Produtos','Galeria','catalog']],['Página inicial',sections],['Configurações',['config','code']]]){
+  el(menu,'b',title)
+  for(const k of keys){
+   const b=button(menu,names[k]||k,()=>{if(pending)return;section=k;search=category='';editing=null;drawer(false);draw()},k===section?'active':'')
+   if(k===section)b.setAttribute('aria-current','page')
+   if(k==='Produtos'||k==='Galeria')el(b,'span',d[k.toUpperCase()].length)
+  }
+ }
 }
-$('form').onsubmit=async e=>{
+async function load(path){
+ ;[rev,d]=JSON.parse(await request(path))
+ dirty=path==='previous';section='Produtos';search=category='';editing=null
+ $('form').hidden=true;$('#app').hidden=false;drawer(false);draw()
+}
+$('form').onsubmit=e=>{
  e.preventDefault()
  token=btoa(String.fromCharCode(...new TextEncoder().encode($('input').value)))
- await load('load');$('input').value=''
+ action('Entrando…',async()=>{await load('load');$('input').value=''})
 }
 $('#exit').onclick=()=>location.reload()
-$('#restore').onclick=()=>{if(confirm('Substituir o rascunho pela versão anterior? Para confirmar, publique depois.'))load('previous')}
-$('#preview').onclick=async()=>{
- $('iframe').srcdoc=await request('preview',[rev,d]);$('dialog').showModal()
+$('#restore').onclick=()=>{if(confirm('Carregar a versão anterior e descartar as edições locais? A loja só muda ao publicar.'))action('Carregando…',()=>load('previous'))}
+function check(){
+ for(const [i,p] of d.PRODUTOS.entries()){
+  const title=p.nome.trim()||'Produto '+(i+1)
+  if(!p.nome.trim()||!p.foto||!d.CATEGORIAS.slice(1).includes(p.cat)||p.precoRef<0||!Number.isFinite(p.precoRef))throw Error(title+' · confira nome, foto, categoria e preço em Produtos.')
+ }
+ for(const [i,g] of d.GALERIA.entries())if(!g.foto||!g.url.startsWith('https://'))throw Error('Fotos do Instagram · confira a foto e o link HTTPS do item '+(i+1)+'.')
 }
-$('#publish').onclick=async()=>{
- if(!confirm('Publicar na loja agora?'))return
- const snapshot=JSON.stringify(d)
- rev=Number(await request('save',[rev,d]))
- dirty=snapshot!==JSON.stringify(d)
- note(dirty?'Há novas alterações pendentes':'Publicado · versão '+rev)
+$('#preview').onclick=()=>action('Preparando prévia…',async()=>{
+ check();$('iframe').srcdoc=await request('preview',[rev,d]);$('dialog').showModal()
+})
+$('#publish').onclick=()=>{
+ if(confirm('Publicar todas as alterações na loja agora?'))action('Enviando fotos e alterações…',async()=>{
+  check();rev=Number(await request('save',[rev,d]));dirty=false
+ })
 }
 function field(parent,obj,key,title,type='text'){
- const label=el(parent,'label',title),v=obj[key],list=Array.isArray(v)
- const input=el(label,type==='code'||type==='long'||v.length>75?'textarea':'input')
+ const label=el(parent,'label',title),v=obj[key]??'',list=Array.isArray(v)
+ const input=el(label,type==='category'?'select':type==='code'||type==='long'||v.length>64?'textarea':'input')
+ if(type==="category"){
+  const opts=d.CATEGORIAS.slice(1)
+  if(!opts.includes(v))el(input,'option',v+' (revisar)').value=v
+  for(const cat of opts)el(input,'option',cat)
+ }
  if(type==='code')input.className='code'
- if(type==='price'){input.type='number';input.min=0;input.step='.01'}
+ if(type==='price'){input.type='number';input.min=0;input.step='.01';input.inputMode='decimal'}
  input.value=list?v.join(', '):v
- let img
  input.oninput=()=>{
-  obj[key]=list?input.value.split(',').map(s=>s.trim()).filter(Boolean):type==='price'?Number(input.value):input.value
-  if(img)img.src=input.value
+  const next=list?input.value.split(',').map(s=>s.trim()).filter(Boolean):input.value
+  obj[key]=type==='price'?input.valueAsNumber:key==='CATEGORIAS'?['Tudo',...new Set(next.filter(c=>c!=='Tudo'))]:next
   changed()
  }
- if(type==='photo'){
-  img=el(parent,'img');if(v)img.src=v
-  const file=el(parent,'input');file.type='file';file.accept='image/png,image/jpeg,image/webp'
-  file.onchange=()=>{
-   const f=file.files[0];if(!f)return
-   if(f.size>3000000||!['image/png','image/jpeg','image/webp'].includes(f.type))return note('Use JPG, PNG ou WebP até 3 MB')
-   const reader=new FileReader();pending++
-   reader.onloadend=()=>{pending--;if(reader.result){input.value=reader.result;input.oninput()}else note('Erro na leitura')}
-   reader.readAsDataURL(f)
+ return input
+}
+function photo(parent,obj,key,title){
+ const box=el(parent,'div','','photo')
+ el(box,'h3',title)
+ const img=el(box,'img');img.alt=title
+ const original=obj[key]
+ const file=el(box,'input');file.type='file';file.accept='image/png,image/jpeg,image/webp';file.hidden=true
+ const choose=button(box,'',()=>file.click())
+ const undo=button(box,'Desfazer troca de foto',()=>{if(!pending){obj[key]=original;update(original);changed()}})
+ const status=el(box,'small')
+ el(box,'small','JPG, PNG ou WebP até 3 MB. A foto vai para a loja ao publicar.')
+ const more=el(box,'details');el(more,'summary','Usar link de imagem')
+ const link=el(more,'input');link.placeholder='https://…';link.setAttribute('aria-label','Link da imagem')
+ function update(v){
+  undo.hidden=v===original;img.hidden=!v
+  if(v)img.src=v
+  else img.removeAttribute('src')
+  choose.textContent=v?'Trocar foto':'Escolher foto'
+  link.value=v&&!v.startsWith('data:')?v:''
+  status.textContent=v?'':'Nenhuma foto escolhida'
+ }
+ img.onerror=()=>{if(!img.hidden)status.textContent='Não foi possível abrir a imagem. Confira o link.'}
+ update(obj[key])
+ link.onchange=()=>{
+  const v=link.value.trim()
+  if(!/^(https:\/\/|\/media\/)/.test(v)){status.textContent='Informe um link HTTPS.';return}
+  obj[key]=v;update(v);changed()
+ }
+ file.onchange=async()=>{
+  const f=file.files[0];file.value='';if(!f)return
+  if(f.size>3000000||!['image/png','image/jpeg','image/webp'].includes(f.type)){status.textContent='Escolha JPG, PNG ou WebP de até 3 MB.';return}
+  pending++;choose.disabled=true;link.disabled=true;note('Preparando foto…');status.textContent='Lendo '+f.name
+  try{
+   let data=await new Promise((ok,fail)=>{const reader=new FileReader();reader.onload=()=>ok(reader.result);reader.onerror=fail;reader.readAsDataURL(f)})
+   const probe=new Image();probe.src=data;await probe.decode()
+   if(f.size>500000&&f.type==='image/jpeg'){
+    const canvas=document.createElement('canvas'),scale=Math.min(1,1800/Math.max(probe.width,probe.height))
+    canvas.width=Math.max(1,Math.round(probe.width*scale));canvas.height=Math.max(1,Math.round(probe.height*scale))
+    canvas.getContext('2d').drawImage(probe,0,0,canvas.width,canvas.height)
+    const compact=canvas.toDataURL('image/jpeg',.88)
+    if(compact.startsWith('data:image/jpeg')&&compact.length<data.length)data=compact
+   }
+   obj[key]=data;update(data);status.textContent=f.name+' · '+Math.ceil(data.length*.75/1000)+' KB';dirty=true
+  }catch{status.textContent='Não foi possível ler essa foto. Escolha outro arquivo.'}
+  finally{pending--;choose.disabled=false;link.disabled=false;note()}
+ }
+}
+function heading(title,hint){
+ const row=el(main,'div','','row'),wrap=el(row,'div')
+ el(wrap,'h1',title);if(hint)el(wrap,'p',hint)
+ return row
+}
+function catalogue(){
+ const product=section==='Produtos',items=product?d.PRODUTOS:d.GALERIA
+ if(editing){
+  const p=editing,i=items.indexOf(p)
+  button(main,'← Voltar para '+names[section],()=>{if(!pending){editing=null;draw()}})
+  const panel=el(main,'section','','panel')
+  el(panel,'div',(product?'Produto':'Foto do Instagram')+' · posição '+(i+1)+' de '+items.length,'eyebrow')
+  const title=el(panel,'h1',p.nome||p.rotulo||(product?'Novo produto':'Nova foto'))
+  const split=el(panel,'div','','split')
+  photo(split,p,'foto',product?'Foto do produto':'Foto da galeria')
+  const fields=el(split,'div','','fields')
+  const name=field(fields,p,product?'nome':'rotulo',product?'Nome do produto':'Legenda')
+  name.addEventListener('input',()=>title.textContent=name.value||'Sem título')
+  if(product){
+   field(fields,p,'cat','Categoria','category')
+   field(fields,p,'precoRef','Preço de referência (R$)','price')
+   field(fields,p,'desc','Descrição','long')
+  }else{
+   field(fields,p,'url','Link da publicação (https://)')
+   field(fields,p,'alt','Descrição da imagem','long')
+  }
+  el(fields,'small','Clique em Publicar para atualizar a loja. Você pode editar outras peças antes de publicar.')
+  const bar=el(panel,'div','','foot')
+  button(bar,'Concluir edição',()=>{if(!pending){editing=null;search=category='';draw()}},'primary')
+  for(const step of [-1,1])if(items[i+step])button(bar,step<0?'↑ Subir':'↓ Descer',()=>{
+   if(pending)return
+   items.splice(i,1);items.splice(i+step,0,p);changed();draw()
+  })
+  button(bar,'Remover',()=>{if(!pending&&confirm('Remover “'+title.textContent+'” do rascunho?')){items.splice(i,1);editing=null;changed();draw()}},'danger')
+  return
+ }
+ const row=heading(names[section],product?'Escolha uma peça para editar a foto, o preço e a descrição.':'Escolha uma foto para editar a legenda e o link do Instagram.')
+ button(row,product?'+ Novo produto':'+ Nova foto',()=>{
+  editing=product?{id:'p-'+Date.now(),nome:'',cat:d.CATEGORIAS[1]||'',desc:'',precoRef:0,foto:''}:{rotulo:'',url:'',alt:'',foto:''}
+  items.unshift(editing);changed();draw()
+ },'primary')
+ const tools=el(main,'div','','tools'),q=el(tools,'input')
+ q.type='search';q.placeholder=product?'Buscar produto…':'Buscar foto…';q.value=search;q.setAttribute('aria-label',q.placeholder)
+ if(product){
+  const select=el(tools,'select');select.setAttribute('aria-label','Filtrar por categoria')
+  el(select,'option','Todas as categorias').value=''
+  for(const cat of d.CATEGORIAS.slice(1))el(select,'option',cat)
+  select.value=category;select.onchange=()=>{category=select.value;cards()}
+ }
+ const count=el(tools,'small'),grid=el(main,'div','','grid')
+ q.oninput=()=>{search=q.value;cards()}
+ function cards(){
+  grid.replaceChildren()
+  const visible=items.filter(p=>(!category||p.cat===category)&&[p.nome,p.cat,p.rotulo,p.alt].join(' ').toLowerCase().includes(search.toLowerCase().trim()))
+  count.textContent=visible.length+' de '+items.length
+  if(!visible.length)el(grid,'p','Nenhum item encontrado.')
+  for(const p of visible){
+   const card=button(grid,'',()=>{editing=p;draw()},'card')
+   if(p.foto){const img=el(card,'img');img.alt='';img.loading='lazy';img.src=p.foto}
+   else el(card,'p','+ Escolher foto','info')
+   const info=el(card,'div','','info')
+   if(product)el(info,'small',p.cat)
+   el(info,'strong',p.nome||p.rotulo||'Sem título')
+   const line=el(info,'div','','row')
+   if(product)el(line,'span',Number.isFinite(p.precoRef)?p.precoRef.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):'Revisar preço')
+   el(line,'span','Editar →','edit')
+  }
+ }
+ cards()
+}
+const blocks={
+ 0:'Fotos da abertura',3:'Identidade da loja',8:'Marca do menu',13:'Links do menu',18:'Botão da sacola',
+ 20:'Fotos da capa',23:'Título e apresentação',31:'Botões da capa',33:'Destaques',
+ 39:'Título e introdução',42:'Coleção 1',48:'Coleção 2',54:'Coleção 3',60:'Coleção 4',
+ 66:'Apresentação da vitrine',69:'Aviso sobre preços',72:'Fotos da loja',78:'História da loja',
+ 86:'Benefícios',94:'Botões',96:'Convite para o grupo',100:'Botões do grupo',102:'Apresentação do Instagram',
+ 105:'Convite e endereço',110:'Informações da loja',113:'WhatsApp',116:'Grupo VIP',119:'Instagram',122:'Localização',
+ 124:'Marca e descrição',130:'Navegação',135:'Créditos',137:'Título da sacola',140:'Resumo e ações'
+}
+function panel(title){
+ const wrap=el(main,'section','','panel')
+ el(wrap,'h2',title);return wrap
+}
+const labels={
+ 5:'Nome da marca',6:'Complemento',7:'Subtítulo',10:'Nome da marca',11:'Complemento',12:'Subtítulo',
+ 13:'Link de coleções',14:'Link da vitrine',15:'Link sobre a loja',16:'Link da galeria',17:'Link de contato',18:'Nome do botão',19:'Quantidade inicial',
+ 23:'Localização',24:'Título',25:'Destaque do título',26:'Introdução',27:'Tamanhos em destaque',28:'Continuação',29:'Entrega em destaque',30:'Pontuação final',
+ 31:'Botão da coleção',32:'Botão do WhatsApp',33:'Tamanhos',34:'Legenda dos tamanhos',35:'Loja física',36:'Endereço',37:'Venda on-line',38:'Entrega',
+ 39:'Título',40:'Destaque do título',41:'Introdução',66:'Título',67:'Destaque do título',68:'Descrição',69:'Símbolo',70:'Aviso em destaque',71:'Detalhes',
+ 78:'Título',79:'Destaque do título',80:'Início da apresentação',81:'Nome da loja',82:'Apresentação',83:'Convite',84:'Endereço',85:'Atendimento',
+ 94:'Botão da sacola',95:'Botão do Instagram',97:'Título',98:'Destaque do título',99:'Descrição',100:'Entrar no grupo',101:'Falar com a loja',
+ 102:'Título',103:'Destaque do título',104:'Descrição',105:'Título',106:'Destaque do título',107:'Introdução',108:'Endereço',109:'Atendimento',
+ 110:'Tamanhos',111:'Canais de venda',112:'Envio',122:'Endereço',123:'Cidade e estado',126:'Nome da marca',127:'Complemento',128:'Subtítulo',
+ 129:'Descrição',135:'Direitos autorais',136:'Crédito do site',137:'Título',138:'Destaque do título',139:'Fechar',140:'Total',141:'Valor inicial',
+ 142:'Aviso de preço',143:'Botão do WhatsApp',144:'Botão para copiar'
+}
+for(const start of [45,51,57,63,113,116,119])['Título','Descrição','Botão'].forEach((label,i)=>labels[start+i]=label)
+for(const start of [86,88,90,92]){labels[start]='Benefício '+(1+(start-86)/2);labels[start+1]='Descrição'}
+function content(){
+ heading(names[section]||section,'Os campos seguem a ordem em que aparecem na loja. Confira as mudanças em Ver prévia.')
+ let wrap,group,fields,photos,n=0
+ for(const [key,f] of Object.entries(d.campos)){
+  if(f[0]!==section)continue
+  const id=Number(key.slice(1))
+  if(!wrap||blocks[id]){
+   wrap=panel(blocks[id]||'Conteúdo');group=el(wrap,'div')
+   fields=photos=null;n=0
+  }
+  if(f[1]==='src'){
+   if(!photos){photos=el(group,'div','','grid');if(fields)group.prepend(photos)}
+   photo(photos,f,2,[3,8,124].includes(id)?'Logo':'Foto '+(photos.children.length+1))
+  }else{
+   if(!fields)fields=el(group,'div','','fields')
+   if(photos||group.children.length>1)group.className='fields'
+   const kind=f[1]==='data-ir'?'category':'text'
+   const label=kind==='category'?'Categoria ao clicar':f[1]==='alt'?'Descrição da foto '+(photos?.children.length||1):'Texto '+(++n)
+   field(fields,f,2,labels[id]||label,kind)
   }
  }
 }
 function draw(){
- main.replaceChildren()
- const s=menu.value
- el(main,'h2',s)
- if(s==='Configurações'){
-  el(main,'small','Separe listas por vírgulas. Mantenha Tudo como primeira categoria. Use os mesmos nomes nos produtos e nos atalhos de colecoes.')
-  d['Imagem social']??=''
-  d['Texto alternativo social']??=''
-  el(main,'p','Imagem social opcional · URL HTTPS de 1200 × 630 px. Deixe em branco para usar o cartão Lorena Modas.')
-  for(const k of ['Título','Descrição','Imagem social','Texto alternativo social','WhatsApp','Grupo VIP','Instagram','Créditos','CATEGORIAS','TAMANHOS','faixa1','faixa2'])field(main,d,k,k)
- }else if(s==='Modelo HTML'){
-  el(main,'small','Avançado · Inclui CSS e JavaScript. Preserve os marcadores {{…}}. Use somente código confiável e confira a prévia.')
-  field(main,d,'modelo','Documento','code')
- }else if(s==='Produtos'||s==='Galeria'){
-  const product=s==='Produtos',items=product?d.PRODUTOS:d.GALERIA
-  button(main,'+ Adicionar',()=>{
-   items.unshift(product?{id:'p-'+Date.now(),nome:'',cat:d.CATEGORIAS[1]||'',desc:'',precoRef:0,foto:''}:{rotulo:'',url:'',alt:'',foto:''})
-   changed();draw();$('details').open=true
-  })
-  items.forEach((p,i)=>{
-   const card=el(main,'article'),box=el(card,'details')
-   const summary=el(box,'summary',(i+1)+' · '+(p.nome||p.rotulo||'Novo'))
-   for(const [k,t] of Object.entries(product?{nome:'Nome',cat:'Categoria',desc:'Descrição',precoRef:'Preço de referência (R$)',foto:'Foto'}:{rotulo:'Legenda',url:'Link HTTPS',alt:'Descrição da imagem',foto:'Foto'}))
-    field(box,p,k,t,k==='foto'?'photo':k==='precoRef'?'price':'text')
-   box.oninput=()=>summary.textContent=(i+1)+' · '+(p.nome||p.rotulo||'Novo')
-   const bar=el(box,'nav')
-   for(const step of [-1,1])if(items[i+step])button(bar,step<0?'↑ Subir':'↓ Descer',()=>{
-    items.splice(i,1);items.splice(i+step,0,p);changed();draw()
-   })
-   button(bar,'Remover',()=>{if(confirm('Remover este item?')){items.splice(i,1);changed();draw()}})
-  })
- }else{
-  for(const [id,f] of Object.entries(d.campos))if(f[0]===s)
-   field(main,f,2,({src:'Imagem',alt:'Descrição da imagem','data-ir':'Categoria de destino',texto:'Texto'})[f[1]]+' · '+id,f[1]==='src'?'photo':'text')
- }
+ main.replaceChildren();navigation();scrollTo(0,0)
+ if(section==='Produtos'||section==='Galeria'){catalogue();return}
+ if(section==='config'){
+  heading(names.config,'Atualize os contatos e a apresentação da loja nas buscas e redes sociais.')
+  const links=panel('Links da loja')
+  for(const k of ['WhatsApp','Grupo VIP','Instagram','Créditos'])field(links,d,k,k)
+  const seo=panel('Busca e compartilhamento')
+  el(seo,'small','Use uma URL HTTPS de 1200 × 630 px para a imagem social. Deixe em branco para usar o cartão Lorena Modas.')
+  for(const k of ['Título','Descrição','Imagem social','Texto alternativo social'])field(seo,d,k,k)
+ }else if(section==='catalog'){
+  heading(names.catalog,'Separe cada opção com vírgula.')
+  const wrap=panel('Opções da vitrine')
+  el(wrap,'p','O filtro Tudo é incluído automaticamente. Ao renomear categorias, revise os produtos e as coleções.')
+  const cats=field(wrap,d,'CATEGORIAS','Categorias')
+  cats.value=d.CATEGORIAS.slice(1).join(', ')
+  field(wrap,d,'TAMANHOS','Tamanhos disponíveis')
+  const band=panel('Faixas de texto em movimento')
+  field(band,d,'faixa1','Primeira faixa');field(band,d,'faixa2','Segunda faixa')
+ }else if(section==='code'){
+  heading(names.code,'Avançado · Preserve os marcadores {{…}} e confira a prévia antes de publicar.')
+  field(panel('Modelo HTML'),d,'modelo','HTML, CSS e JavaScript','code')
+ }else content()
 }
-menu.onchange=()=>{draw();scrollTo(0,0)}
 </script></html>
