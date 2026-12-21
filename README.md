@@ -13,3 +13,7 @@ Tienda en portugués con pedidos por WhatsApp. Los importes son de referencia. L
 El primer inicio importa seed.json. Los siguientes conservan la edición guardada. Respaldar PostgreSQL antes de cambios importantes. Mantener media/ en el repositorio para las fotos originales. Las nuevas fotos se almacenan en el documento de la tienda. Límite de 3 MB por archivo y 24 MB por solicitud incluyendo la codificación. Para catálogos grandes usar enlaces HTTPS.
 
 El editor avanzado permite ejecutar código en la tienda. Reservar la clave para administradores de confianza. Para cambiarla, actualizar ADMIN_PASSWORD y reiniciar. Al cambiar categorías actualizar también los productos y los destinos en colecoes. Mantener Tudo en primer lugar.
+
+## Metadatos y enlaces compartidos
+
+En Coolify se puede definir SITE_URL con el origen HTTPS público, sin ruta, para fijar el dominio canónico. Si se omite se usa el dominio de la solicitud con HTTPS. En /admin → Configurações se editan título, descripción, URL HTTPS de imagen social y texto alternativo. Dejar la URL vacía usa /og.jpg (1200 × 630). Los cambios de metadatos se aplican también a las tiendas ya inicializadas.
