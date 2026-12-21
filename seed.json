@@ -1,0 +1,938 @@
+{
+  "PRODUTOS": [
+    {
+      "id": "vestido-festa-branco",
+      "nome": "Vestido de festa um ombro só",
+      "cat": "Vestidos",
+      "foto": "/media/04f2ebe4a232d7ec",
+      "desc": "Da coleção de festas: drapeado elegante para brilhar na festa e usar muito depois também.",
+      "precoRef": 249.9
+    },
+    {
+      "id": "vestido-marrom",
+      "nome": "Vestido marrom um ombro só",
+      "cat": "Vestidos",
+      "foto": "/media/665f943bfa1ed58f",
+      "desc": "O charme do marrom com modernidade e elegância na medida certa.",
+      "precoRef": 189.9
+    },
+    {
+      "id": "vestido-malha",
+      "nome": "Vestido longo em malha",
+      "cat": "Vestidos",
+      "foto": "/media/1edd7afc37cafcd2",
+      "desc": "Modelagem soltinha que abraça o corpo e valoriza as curvas. Perfeito para os dias quentes.",
+      "precoRef": 139.9
+    },
+    {
+      "id": "vestido-midi-duna",
+      "nome": "Vestido midi crepe duna",
+      "cat": "Vestidos",
+      "foto": "/media/69be877bb22dba9b",
+      "desc": "Decote em V, babado delicado e estampas para escolher. Não amassa, não marca.",
+      "precoRef": 169.9
+    },
+    {
+      "id": "vestido-azul",
+      "nome": "Vestido longo viscolinho azul",
+      "cat": "Vestidos",
+      "foto": "/media/55611511a496e9c0",
+      "desc": "O queridinho da loja: leve, fluido e com caimento que valoriza.",
+      "precoRef": 179.9
+    },
+    {
+      "id": "vestido-verde",
+      "nome": "Vestido ombro a ombro verde",
+      "cat": "Vestidos",
+      "foto": "/media/d586aa99f052ec41",
+      "desc": "Fresquinho e estiloso, para quem ama um vestido em qualquer ocasião.",
+      "precoRef": 159.9
+    },
+    {
+      "id": "saia-crepe",
+      "nome": "Saia em crepe com fenda",
+      "cat": "Saias",
+      "foto": "/media/96c4057f2f173276",
+      "desc": "Fenda frontal e cós com elástico: conforto, caimento e mil possibilidades.",
+      "precoRef": 129.9
+    },
+    {
+      "id": "saia-midi-malha",
+      "nome": "Saia midi de malha canelada",
+      "cat": "Saias",
+      "foto": "/media/9c7871a14a5de609",
+      "desc": "A best-seller da categoria. Vai da rasteirinha ao salto, o ano todo.",
+      "precoRef": 119.9
+    },
+    {
+      "id": "calca-jeans",
+      "nome": "Calça jeans + t-shirt",
+      "cat": "Jeans",
+      "foto": "/media/49da055a4b092b0d",
+      "desc": "Duas peças que nunca saem de moda e multiplicam os seus looks.",
+      "precoRef": 199.9
+    },
+    {
+      "id": "jaqueta-jeans",
+      "nome": "Jaqueta jeans",
+      "cat": "Jeans",
+      "foto": "/media/12a3eeb12fb6d9a9",
+      "desc": "A peça curinga que você usa o ano todo, por cima de tudo.",
+      "precoRef": 229.9
+    },
+    {
+      "id": "blusa-canelada",
+      "nome": "Blusa canelada marrom",
+      "cat": "Blusas",
+      "foto": "/media/f9e2abcfcdd6cff3",
+      "desc": "Malha encorpada, sem transparência e com segurança para o dia a dia.",
+      "precoRef": 69.9
+    },
+    {
+      "id": "cropped-canelado",
+      "nome": "Cropped canelado premium",
+      "cat": "Blusas",
+      "foto": "/media/099368ad18fabd99",
+      "desc": "Malha premium super versátil, essencial no guarda-roupa. Várias cores.",
+      "precoRef": 89.9
+    },
+    {
+      "id": "bata-azul",
+      "nome": "Bata com elástico azul",
+      "cat": "Blusas",
+      "foto": "/media/44a944982e5a218d",
+      "desc": "Tecido estruturado e fresquinho. Combina com calça, short ou saia.",
+      "precoRef": 99.9
+    },
+    {
+      "id": "versa",
+      "nome": "Regata Coleção Versa",
+      "cat": "Blusas",
+      "foto": "/media/a2c05fd0bd620c9c",
+      "desc": "Parece básica, mas transforma qualquer look em produção estilosa.",
+      "precoRef": 79.9
+    },
+    {
+      "id": "conjunto-short",
+      "nome": "Conjunto duna com short",
+      "cat": "Conjuntos",
+      "foto": "/media/7da2c2cde2b7aa94",
+      "desc": "Blusa de um ombro só com detalhe em metal e short com elástico na cintura.",
+      "precoRef": 149.9
+    },
+    {
+      "id": "conjunto-azul",
+      "nome": "Conjunto elegante azul",
+      "cat": "Conjuntos",
+      "foto": "/media/a8ebaf5d688abfc6",
+      "desc": "Caimento perfeito, confortável e super estiloso. Um look, vários usos.",
+      "precoRef": 129.9
+    }
+  ],
+  "GALERIA": [
+    {
+      "foto": "/media/04f2ebe4a232d7ec",
+      "alt": "Vestido branco de festa de um ombro só",
+      "url": "https://www.instagram.com/reel/Dg8VJQLNnH1/",
+      "rotulo": "Coleção festas"
+    },
+    {
+      "foto": "/media/4a236584c0d7c3fe",
+      "alt": "Coleção cápsula com vestidos vermelhos",
+      "url": "https://www.instagram.com/p/DSdBJ7XjqiN/",
+      "rotulo": "Coleção cápsula"
+    },
+    {
+      "foto": "/media/54f313f459736f49",
+      "alt": "Vestido verde de verão ombro a ombro",
+      "url": "https://www.instagram.com/p/DTiyJDNEbj3/",
+      "rotulo": "Muita cor no verão"
+    },
+    {
+      "foto": "/media/39eb986aa13c58f0",
+      "alt": "Novos modelos de jeans na loja",
+      "url": "https://www.instagram.com/p/DQy8K3PDrmp/",
+      "rotulo": "Jeans novos"
+    },
+    {
+      "foto": "/media/96c4057f2f173276",
+      "alt": "Saia em crepe preta com blusa verde",
+      "url": "https://www.instagram.com/p/DgzusZYHXwa/",
+      "rotulo": "Uma saia, mil looks"
+    },
+    {
+      "foto": "/media/f177887cbea625dd",
+      "alt": "Lenço 90 por 90 e suas várias formas de usar",
+      "url": "https://www.instagram.com/p/DXpXF_XkWjt/",
+      "rotulo": "Lenço 90x90"
+    },
+    {
+      "foto": "/media/1edd7afc37cafcd2",
+      "alt": "Vestido longo em malha marrom",
+      "url": "https://www.instagram.com/p/DhBoeKInQRa/",
+      "rotulo": "Vestidos em malha"
+    }
+  ],
+  "TAMANHOS": [
+    "P",
+    "M",
+    "G",
+    "GG"
+  ],
+  "CATEGORIAS": [
+    "Tudo",
+    "Vestidos",
+    "Blusas",
+    "Saias",
+    "Jeans",
+    "Conjuntos"
+  ],
+  "faixa1": [
+    "Do P ao GG",
+    "Loja física e on-line",
+    "Vigário Jobim 135",
+    "Do RS para todo o Brasil"
+  ],
+  "faixa2": [
+    "Vestidos",
+    "Jeans",
+    "Conjuntos",
+    "Blusas caneladas",
+    "Grupo VIP",
+    "Peças limitadas"
+  ],
+  "WhatsApp": "https://wa.me/message/QAKKJHVU66NIF1",
+  "Instagram": "https://www.instagram.com/_lorenamodas_/",
+  "Grupo VIP": "https://chat.whatsapp.com/Dk6LzCCDyw40BKfrdn3HZFh",
+  "Créditos": "https://tuweb.knjpro.site",
+  "Título": "Lorena Modas — Moda Feminina | Santana do Livramento",
+  "Descrição": "Peças que valorizam quem você é, do P ao GG. Loja física e on-line na Vigário Jobim 135, Santana do Livramento. Do RS para todo o Brasil.",
+  "campos": {
+    "f0": [
+      "Abertura",
+      "src",
+      "/media/665f943bfa1ed58f"
+    ],
+    "f1": [
+      "Abertura",
+      "src",
+      "/media/04f2ebe4a232d7ec"
+    ],
+    "f2": [
+      "Abertura",
+      "src",
+      "/media/55611511a496e9c0"
+    ],
+    "f3": [
+      "Abertura",
+      "src",
+      "/media/ebe7aaa57e1b41b4"
+    ],
+    "f4": [
+      "Abertura",
+      "alt",
+      "Logo da Lorena Modas"
+    ],
+    "f5": [
+      "Abertura",
+      "texto",
+      "Lorena"
+    ],
+    "f6": [
+      "Abertura",
+      "texto",
+      "Modas"
+    ],
+    "f7": [
+      "Abertura",
+      "texto",
+      "Moda feminina · P ao GG"
+    ],
+    "f8": [
+      "Menu",
+      "src",
+      "/media/ebe7aaa57e1b41b4"
+    ],
+    "f9": [
+      "Menu",
+      "alt",
+      "Logo da Lorena Modas"
+    ],
+    "f10": [
+      "Menu",
+      "texto",
+      "Lorena"
+    ],
+    "f11": [
+      "Menu",
+      "texto",
+      "Modas"
+    ],
+    "f12": [
+      "Menu",
+      "texto",
+      "Moda feminina"
+    ],
+    "f13": [
+      "Menu",
+      "texto",
+      "Coleções"
+    ],
+    "f14": [
+      "Menu",
+      "texto",
+      "Loja"
+    ],
+    "f15": [
+      "Menu",
+      "texto",
+      "A loja"
+    ],
+    "f16": [
+      "Menu",
+      "texto",
+      "Instagram"
+    ],
+    "f17": [
+      "Menu",
+      "texto",
+      "Contato"
+    ],
+    "f18": [
+      "Menu",
+      "texto",
+      "Sacola"
+    ],
+    "f19": [
+      "Menu",
+      "texto",
+      "0"
+    ],
+    "f20": [
+      "Capa",
+      "src",
+      "/media/04f2ebe4a232d7ec"
+    ],
+    "f21": [
+      "Capa",
+      "src",
+      "/media/665f943bfa1ed58f"
+    ],
+    "f22": [
+      "Capa",
+      "src",
+      "/media/55611511a496e9c0"
+    ],
+    "f23": [
+      "Capa",
+      "texto",
+      "✦ Santana do Livramento · RS"
+    ],
+    "f24": [
+      "Capa",
+      "texto",
+      "Vista quem"
+    ],
+    "f25": [
+      "Capa",
+      "texto",
+      "você é."
+    ],
+    "f26": [
+      "Capa",
+      "texto",
+      "Peças que valorizam quem você é,"
+    ],
+    "f27": [
+      "Capa",
+      "texto",
+      "do P ao GG"
+    ],
+    "f28": [
+      "Capa",
+      "texto",
+      ". Loja física e on-line na Vigário Jobim 135 —"
+    ],
+    "f29": [
+      "Capa",
+      "texto",
+      "do RS para todo o Brasil"
+    ],
+    "f30": [
+      "Capa",
+      "texto",
+      "."
+    ],
+    "f31": [
+      "Capa",
+      "texto",
+      "Ver a coleção"
+    ],
+    "f32": [
+      "Capa",
+      "texto",
+      "Chamar no WhatsApp"
+    ],
+    "f33": [
+      "Capa",
+      "texto",
+      "P ao GG"
+    ],
+    "f34": [
+      "Capa",
+      "texto",
+      "tamanhos reais"
+    ],
+    "f35": [
+      "Capa",
+      "texto",
+      "Loja física"
+    ],
+    "f36": [
+      "Capa",
+      "texto",
+      "Vigário Jobim 135"
+    ],
+    "f37": [
+      "Capa",
+      "texto",
+      "On-line"
+    ],
+    "f38": [
+      "Capa",
+      "texto",
+      "para todo o Brasil"
+    ],
+    "f39": [
+      "colecoes",
+      "texto",
+      "Escolha o seu"
+    ],
+    "f40": [
+      "colecoes",
+      "texto",
+      "momento"
+    ],
+    "f41": [
+      "colecoes",
+      "texto",
+      "Do vestido que resolve a festa ao jeans de todo dia: cada peça entra no guarda-roupa para multiplicar os seus looks."
+    ],
+    "f42": [
+      "colecoes",
+      "data-ir",
+      "Vestidos"
+    ],
+    "f43": [
+      "colecoes",
+      "src",
+      "/media/69be877bb22dba9b"
+    ],
+    "f44": [
+      "colecoes",
+      "alt",
+      "Vestido midi estampado azul e branco da Lorena Modas"
+    ],
+    "f45": [
+      "colecoes",
+      "texto",
+      "Vestidos"
+    ],
+    "f46": [
+      "colecoes",
+      "texto",
+      "Malha, crepe duna e fluidos que abraçam o corpo sem marcar."
+    ],
+    "f47": [
+      "colecoes",
+      "texto",
+      "Ver vestidos →"
+    ],
+    "f48": [
+      "colecoes",
+      "data-ir",
+      "Jeans"
+    ],
+    "f49": [
+      "colecoes",
+      "src",
+      "/media/12a3eeb12fb6d9a9"
+    ],
+    "f50": [
+      "colecoes",
+      "alt",
+      "Jaqueta jeans e calça jeans vestidas na loja"
+    ],
+    "f51": [
+      "colecoes",
+      "texto",
+      "Jeans"
+    ],
+    "f52": [
+      "colecoes",
+      "texto",
+      "Lavagens lindas e modelagens confortáveis, do básico ao moderno."
+    ],
+    "f53": [
+      "colecoes",
+      "texto",
+      "Ver jeans →"
+    ],
+    "f54": [
+      "colecoes",
+      "data-ir",
+      "Conjuntos"
+    ],
+    "f55": [
+      "colecoes",
+      "src",
+      "/media/7da2c2cde2b7aa94"
+    ],
+    "f56": [
+      "colecoes",
+      "alt",
+      "Conjunto azul claro de blusa de um ombro só e short"
+    ],
+    "f57": [
+      "colecoes",
+      "texto",
+      "Conjuntos"
+    ],
+    "f58": [
+      "colecoes",
+      "texto",
+      "Um look pronto que vira vários: compra inteligente de verdade."
+    ],
+    "f59": [
+      "colecoes",
+      "texto",
+      "Ver conjuntos →"
+    ],
+    "f60": [
+      "colecoes",
+      "data-ir",
+      "Blusas"
+    ],
+    "f61": [
+      "colecoes",
+      "src",
+      "/media/f9e2abcfcdd6cff3"
+    ],
+    "f62": [
+      "colecoes",
+      "alt",
+      "Blusa canelada marrom da Lorena Modas"
+    ],
+    "f63": [
+      "colecoes",
+      "texto",
+      "Blusas"
+    ],
+    "f64": [
+      "colecoes",
+      "texto",
+      "Caneladas encorpadas e básicas nada óbvias, para usar o ano todo."
+    ],
+    "f65": [
+      "colecoes",
+      "texto",
+      "Ver blusas →"
+    ],
+    "f66": [
+      "loja",
+      "texto",
+      "A loja,"
+    ],
+    "f67": [
+      "loja",
+      "texto",
+      "peça por peça"
+    ],
+    "f68": [
+      "loja",
+      "texto",
+      "Escolha a peça e o tamanho, monte a sua sacola e finalize direto no WhatsApp da loja."
+    ],
+    "f69": [
+      "loja",
+      "texto",
+      "✦"
+    ],
+    "f70": [
+      "loja",
+      "texto",
+      "Valores de referência."
+    ],
+    "f71": [
+      "loja",
+      "texto",
+      "O catálogo on-line está sendo organizado: os preços mostrados aqui são apenas uma referência e a loja confirma valor, cores e disponibilidade no WhatsApp antes de fechar o seu pedido."
+    ],
+    "f72": [
+      "sobre",
+      "src",
+      "/media/665f943bfa1ed58f"
+    ],
+    "f73": [
+      "sobre",
+      "alt",
+      "Produção marrom de um ombro só vestida na Lorena Modas"
+    ],
+    "f74": [
+      "sobre",
+      "src",
+      "/media/4a236584c0d7c3fe"
+    ],
+    "f75": [
+      "sobre",
+      "alt",
+      "Coleção cápsula com vestidos vermelhos na loja"
+    ],
+    "f76": [
+      "sobre",
+      "src",
+      "/media/39eb986aa13c58f0"
+    ],
+    "f77": [
+      "sobre",
+      "alt",
+      "Novos modelos de jeans pendurados na loja"
+    ],
+    "f78": [
+      "sobre",
+      "texto",
+      "Moda que veste"
+    ],
+    "f79": [
+      "sobre",
+      "texto",
+      "bem de verdade"
+    ],
+    "f80": [
+      "sobre",
+      "texto",
+      "A"
+    ],
+    "f81": [
+      "sobre",
+      "texto",
+      "Lorena Modas"
+    ],
+    "f82": [
+      "sobre",
+      "texto",
+      "é a loja de moda feminina de Santana do Livramento feita para mulheres reais: modelagens que valorizam as curvas, tecidos que não amassam nem marcam e peças pensadas para combinar entre si."
+    ],
+    "f83": [
+      "sobre",
+      "texto",
+      "Na loja física da"
+    ],
+    "f84": [
+      "sobre",
+      "texto",
+      "Vigário Jobim 135"
+    ],
+    "f85": [
+      "sobre",
+      "texto",
+      "ou pelo WhatsApp, você escolhe com calma, vê a peça no corpo e sai com um look que funciona na festa, no trabalho e no fim de semana."
+    ],
+    "f86": [
+      "sobre",
+      "texto",
+      "P ao GG"
+    ],
+    "f87": [
+      "sobre",
+      "texto",
+      "Tamanhos para corpos reais, sem aperto e sem sobra"
+    ],
+    "f88": [
+      "sobre",
+      "texto",
+      "Física + on-line"
+    ],
+    "f89": [
+      "sobre",
+      "texto",
+      "Prove na loja ou peça de onde você estiver"
+    ],
+    "f90": [
+      "sobre",
+      "texto",
+      "Do RS p/ o Brasil"
+    ],
+    "f91": [
+      "sobre",
+      "texto",
+      "Envio para todo o país, combinado no WhatsApp"
+    ],
+    "f92": [
+      "sobre",
+      "texto",
+      "Grupo VIP"
+    ],
+    "f93": [
+      "sobre",
+      "texto",
+      "Novidades e peças limitadas em primeira mão"
+    ],
+    "f94": [
+      "sobre",
+      "texto",
+      "Montar minha sacola"
+    ],
+    "f95": [
+      "sobre",
+      "texto",
+      "@_lorenamodas_"
+    ],
+    "f96": [
+      "vip",
+      "src",
+      "/media/4a236584c0d7c3fe"
+    ],
+    "f97": [
+      "vip",
+      "texto",
+      "Entre para o"
+    ],
+    "f98": [
+      "vip",
+      "texto",
+      "Grupo VIP"
+    ],
+    "f99": [
+      "vip",
+      "texto",
+      "Peça limitada acaba rápido. No grupo VIP da Lorena Modas no WhatsApp você vê as novidades, as reposições e as coleções cápsula antes de todo mundo."
+    ],
+    "f100": [
+      "vip",
+      "texto",
+      "Quero entrar no grupo"
+    ],
+    "f101": [
+      "vip",
+      "texto",
+      "Falar com a loja"
+    ],
+    "f102": [
+      "galeria",
+      "texto",
+      "Direto do"
+    ],
+    "f103": [
+      "galeria",
+      "texto",
+      "Instagram"
+    ],
+    "f104": [
+      "galeria",
+      "texto",
+      "Os looks reais da loja, do jeito que aparecem no feed. Toque em uma foto para ver a publicação."
+    ],
+    "f105": [
+      "contato",
+      "texto",
+      "Venha provar"
+    ],
+    "f106": [
+      "contato",
+      "texto",
+      "o seu look"
+    ],
+    "f107": [
+      "contato",
+      "texto",
+      "A loja fica na"
+    ],
+    "f108": [
+      "contato",
+      "texto",
+      "Vigário Jobim 135"
+    ],
+    "f109": [
+      "contato",
+      "texto",
+      ", em Santana do Livramento. Se preferir, chame no WhatsApp: a gente mostra as opções, confirma o seu tamanho e combina a entrega ou o envio."
+    ],
+    "f110": [
+      "contato",
+      "texto",
+      "P ao GG"
+    ],
+    "f111": [
+      "contato",
+      "texto",
+      "Loja física e on-line"
+    ],
+    "f112": [
+      "contato",
+      "texto",
+      "Do RS para todo o Brasil"
+    ],
+    "f113": [
+      "contato",
+      "texto",
+      "WhatsApp da loja"
+    ],
+    "f114": [
+      "contato",
+      "texto",
+      "Pedidos, tamanhos, cores e envios"
+    ],
+    "f115": [
+      "contato",
+      "texto",
+      "→"
+    ],
+    "f116": [
+      "contato",
+      "texto",
+      "Grupo VIP Lorena Modas"
+    ],
+    "f117": [
+      "contato",
+      "texto",
+      "Novidades e peças limitadas em primeira mão"
+    ],
+    "f118": [
+      "contato",
+      "texto",
+      "→"
+    ],
+    "f119": [
+      "contato",
+      "texto",
+      "@_lorenamodas_"
+    ],
+    "f120": [
+      "contato",
+      "texto",
+      "Looks, provadores e coleções novas toda semana"
+    ],
+    "f121": [
+      "contato",
+      "texto",
+      "→"
+    ],
+    "f122": [
+      "contato",
+      "texto",
+      "Vigário Jobim 135"
+    ],
+    "f123": [
+      "contato",
+      "texto",
+      "Santana do Livramento · Rio Grande do Sul"
+    ],
+    "f124": [
+      "Rodapé",
+      "src",
+      "/media/ebe7aaa57e1b41b4"
+    ],
+    "f125": [
+      "Rodapé",
+      "alt",
+      "Logo da Lorena Modas"
+    ],
+    "f126": [
+      "Rodapé",
+      "texto",
+      "Lorena"
+    ],
+    "f127": [
+      "Rodapé",
+      "texto",
+      "Modas"
+    ],
+    "f128": [
+      "Rodapé",
+      "texto",
+      "Moda feminina"
+    ],
+    "f129": [
+      "Rodapé",
+      "texto",
+      "Peças que valorizam quem você é, do P ao GG. Vigário Jobim 135, Santana do Livramento — do RS para todo o Brasil."
+    ],
+    "f130": [
+      "Rodapé",
+      "texto",
+      "Coleções"
+    ],
+    "f131": [
+      "Rodapé",
+      "texto",
+      "Loja"
+    ],
+    "f132": [
+      "Rodapé",
+      "texto",
+      "A loja"
+    ],
+    "f133": [
+      "Rodapé",
+      "texto",
+      "Instagram"
+    ],
+    "f134": [
+      "Rodapé",
+      "texto",
+      "WhatsApp"
+    ],
+    "f135": [
+      "Rodapé",
+      "texto",
+      "© Lorena Modas · Santana do Livramento, RS"
+    ],
+    "f136": [
+      "Rodapé",
+      "texto",
+      "Creado por KNJ"
+    ],
+    "f137": [
+      "Sacola",
+      "texto",
+      "Sua"
+    ],
+    "f138": [
+      "Sacola",
+      "texto",
+      "sacola"
+    ],
+    "f139": [
+      "Sacola",
+      "texto",
+      "✕"
+    ],
+    "f140": [
+      "Sacola",
+      "texto",
+      "Total de referência"
+    ],
+    "f141": [
+      "Sacola",
+      "texto",
+      "R$ 0,00"
+    ],
+    "f142": [
+      "Sacola",
+      "texto",
+      "Valores apenas de referência. Ao finalizar, o seu pedido é copiado e o WhatsApp da loja abre: é só colar na conversa e a loja confirma valor, cores e disponibilidade."
+    ],
+    "f143": [
+      "Sacola",
+      "texto",
+      "Finalizar no WhatsApp"
+    ],
+    "f144": [
+      "Sacola",
+      "texto",
+      "Copiar o pedido"
+    ]
+  },
+  "modelo": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<meta name=\"color-scheme\" content=\"light dark\">\n<link rel=\"icon\" href=\"data:,\">\n<title>{{Título}}</title>\n<meta name=\"description\" content=\"{{Descrição}}\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link href=\"https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700;1,900&family=Archivo:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>\n:root{\n  color-scheme:light dark;\n  --preto:#140e10; --preto2:#1e1518; --rose:#c97e67; --rose-claro:#e9b8a4; --rose-suave:#f6e3da;\n  --dourado:#d9a441; --wpp:#1fae55;\n  --bg:#fdf9f7; --bg2:#f7ece7; --card:#ffffff; --ink:#211417; --muted:#6f5a5e;\n  --line:#e8d5cd; --sombra:0 18px 44px rgba(80,40,30,.14);\n  --serif:\"Playfair Display\",Georgia,serif; --sans:\"Archivo\",system-ui,-apple-system,sans-serif;\n}\n@media (prefers-color-scheme:dark){\n  :root{ --bg:#150f11; --bg2:#1d1417; --card:#22181c; --ink:#f7ebe6; --muted:#c3a79e; --line:#3a272d; --rose-suave:#2c1c20; --sombra:0 18px 44px rgba(0,0,0,.5); }\n}\n*{box-sizing:border-box}\nhtml{scroll-behavior:smooth;overflow-x:clip}\nbody{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip;\n  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}\nimg{display:block;max-width:100%}\na{color:inherit}\nbutton{font-family:inherit;cursor:pointer}\nh1,h2,h3{font-family:var(--serif);margin:0;line-height:1.02}\n.wrap{width:100%;max-width:1560px;margin:0 auto;padding:0 clamp(16px,3.5vw,56px)}\nsection{padding:clamp(56px,7vw,110px) 0}\n\n/* ---------- intro ---------- */\n#intro{position:fixed;inset:0;max-width:100vw;z-index:200;background:var(--preto);display:grid;place-items:center;overflow:hidden;transition:opacity .7s ease,visibility .7s}\n#intro.saiu{opacity:0;visibility:hidden;pointer-events:none}\n#intro .fotos{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);opacity:.5}\n#intro .fotos img{width:100%;height:100%;object-fit:cover;object-position:top center;animation:zoomLento 5s ease forwards}\n#intro::after{content:\"\";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(20,14,16,.35),rgba(20,14,16,.94) 78%)}\n.intro-miolo{position:relative;z-index:2;text-align:center;padding:24px;animation:sobe .9s cubic-bezier(.2,.8,.2,1) both}\n.intro-miolo .logo{width:172px;height:172px;object-fit:cover;border-radius:50%;margin:0 auto;border:2px solid var(--rose-claro);box-shadow:0 0 0 10px rgba(233,184,164,.14),0 30px 70px rgba(0,0,0,.6)}\n.intro-miolo h2{color:#fff;font-size:clamp(38px,7vw,68px);font-weight:800;margin-top:22px}\n.intro-miolo h2 em{font-style:italic;color:var(--rose-claro)}\n.intro-miolo p{color:#e8d3ca;letter-spacing:.34em;text-transform:uppercase;font-size:12px;font-weight:700;margin:14px 0 0}\n.intro-barra{width:min(280px,70vw);height:3px;background:rgba(255,255,255,.18);margin:28px auto 0;border-radius:99px;overflow:hidden}\n.intro-barra i{display:block;height:100%;width:0;background:var(--rose-claro);animation:enche 2.7s linear forwards}\n@keyframes enche{to{width:100%}}\n@keyframes sobe{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}\n@keyframes zoomLento{from{transform:scale(1.14)}to{transform:scale(1.02)}}\n\n/* ---------- header ---------- */\nheader{position:sticky;top:0;z-index:90;background:rgba(20,14,16,.96);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(233,184,164,.22)}\n.header-in{display:flex;align-items:center;gap:18px;min-height:78px;padding-top:8px;padding-bottom:8px}\n.marca{display:flex;align-items:center;gap:13px;text-decoration:none;min-height:60px;margin-right:auto;min-width:0}\n.marca img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:1.5px solid var(--rose-claro);flex:none}\n.marca b{font-family:var(--serif);font-size:25px;font-weight:800;white-space:nowrap;line-height:1}\n.marca b em{color:var(--rose-claro)}\n.marca small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:#cdb0a6;margin-top:4px;font-weight:700}\nnav{display:flex;gap:4px}\nnav a{text-decoration:none;font-weight:700;font-size:14.5px;padding:0 16px;min-height:52px;display:inline-flex;align-items:center;border-radius:99px;color:#f0ded6}\nnav a:hover{background:rgba(233,184,164,.16);color:#fff}\n.btn-sacola{position:relative;min-height:54px;min-width:54px;padding:0 20px;border-radius:99px;border:1.5px solid var(--rose-claro);background:transparent;color:#fff;font-weight:800;font-size:14.5px;display:inline-flex;align-items:center;gap:9px}\n.btn-sacola:hover{background:var(--rose);border-color:var(--rose)}\n.btn-sacola .n{position:absolute;top:-7px;right:-5px;background:var(--rose);color:#fff;min-width:26px;height:26px;border-radius:99px;display:grid;place-items:center;font-size:13px;font-weight:800;padding:0 7px;border:2px solid var(--preto)}\n.btn-sacola .n[hidden]{display:none}\n\n/* ---------- hero ---------- */\n.hero{position:relative;background:var(--preto);color:#fff;overflow:hidden}\n.hero-fotos{position:absolute;inset:0;display:grid;grid-template-columns:1.25fr 1fr 1fr}\n.hero-fotos figure{margin:0;overflow:hidden;position:relative}\n.hero-fotos img{width:100%;height:100%;object-fit:cover;object-position:top center;animation:zoomLento 9s ease forwards}\n.hero-fotos figure:nth-child(2) img{animation-delay:.25s}.hero-fotos figure:nth-child(3) img{animation-delay:.5s}\n.hero::after{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,11,13,.97) 0%,rgba(18,11,13,.92) 34%,rgba(18,11,13,.45) 58%,rgba(18,11,13,.08) 78%),linear-gradient(0deg,rgba(18,11,13,.85),transparent 34%)}\n.hero-in{position:relative;z-index:2;padding-top:clamp(64px,9vw,140px);padding-bottom:clamp(70px,9vw,150px)}\n.hero .tag{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(233,184,164,.55);color:var(--rose-claro);border-radius:99px;padding:10px 18px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;background:rgba(20,14,16,.55)}\n.hero h1{font-size:clamp(54px,9.5vw,148px);font-weight:900;letter-spacing:-.015em;margin-top:24px;max-width:9.5ch}\n.hero h1 em{font-style:italic;font-weight:700;color:var(--rose-claro)}\n.hero .frase{font-size:clamp(18px,2vw,23px);line-height:1.55;color:#f2e0d8;max-width:520px;margin:26px 0 0;font-weight:500}\n.hero .frase strong{color:#fff}\n.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:58px;padding:14px 32px;border-radius:99px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .18s ease,background .18s ease;text-align:center}\n.btn:active{transform:scale(.98)}\n.btn-rose{background:var(--rose);color:#fff;box-shadow:0 16px 36px rgba(201,126,103,.42)}\n.btn-rose:hover{background:#b96c54}\n.btn-claro{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.65);color:#fff}\n.btn-claro:hover{background:rgba(255,255,255,.18)}\n.btn-wpp{background:var(--wpp);color:#fff}\n.btn-wpp:hover{background:#178a43}\n.btn-preto{background:var(--preto);color:#fff}\n.hero-selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:42px}\n.hero-selos span{display:inline-flex;align-items:center;gap:8px;background:rgba(20,14,16,.72);border:1px solid rgba(233,184,164,.35);color:#f4e3db;border-radius:99px;padding:11px 18px;font-size:13.5px;font-weight:700}\n.hero-selos b{color:var(--rose-claro)}\n\n/* ---------- marquee ---------- */\n.faixa{background:var(--rose);color:#fff;overflow:hidden;padding:16px 0;position:relative;z-index:3;box-shadow:0 14px 34px rgba(120,55,35,.3)}\n.faixa.preta{background:var(--preto);color:var(--rose-claro);transform:none;margin:0}\n.faixa-trilho{display:flex;width:max-content;animation:anda 26s linear infinite}\n.faixa span{font-family:var(--serif);font-size:clamp(19px,2.4vw,28px);font-weight:800;white-space:nowrap;padding-right:18px}\n.faixa span i{font-style:normal;opacity:.75;padding:0 8px}\n@keyframes anda{to{transform:translateX(-50%)}}\n\n/* ---------- títulos / reveal ---------- */\n.titulo{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,54px)}\n.titulo h2{font-size:clamp(38px,5.6vw,76px);font-weight:900;letter-spacing:-.01em}\n.titulo h2 em{font-style:italic;color:var(--rose)}\n.titulo p{max-width:440px;color:var(--muted);font-size:17px;line-height:1.6;margin:0;font-weight:500}\n.reveal.viu{animation:revela .85s cubic-bezier(.2,.8,.2,1) both}\n@keyframes revela{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}\n\n/* ---------- categorias ---------- */\n.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}\n.cat{position:relative;border:0;padding:0;border-radius:26px;overflow:hidden;text-align:left;color:#fff;min-height:480px;background:var(--preto);isolation:isolate}\n.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.8,.2,1)}\n.cat:hover img{transform:scale(1.07)}\n.cat::after{content:\"\";position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,10,12,.92) 4%,rgba(16,10,12,.18) 46%,transparent 65%);z-index:1}\n.cat .txt{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px}\n.cat h3{font-size:clamp(30px,2.6vw,42px);font-weight:800}\n.cat p{margin:8px 0 16px;color:#ecd7cd;font-size:14.5px;line-height:1.5;font-weight:500}\n.cat .vai{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:#fff;color:var(--preto);font-weight:800;font-size:14.5px}\n.cat:nth-child(2){margin-top:44px}.cat:nth-child(4){margin-top:44px}\n\n/* ---------- loja ---------- */\n#loja{background:var(--bg2)}\n.filtros{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:36px}\n.filtro{min-height:56px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:800;font-size:15.5px;padding:12px 10px;transition:all .18s}\n.filtro:hover{border-color:var(--rose)}\n.filtro.ativo{background:var(--preto);color:#fff;border-color:var(--preto)}\n@media (prefers-color-scheme:dark){.filtro.ativo{background:var(--rose);border-color:var(--rose)}}\n.aviso-ref{display:flex;gap:12px;align-items:flex-start;background:var(--rose-suave);border:1px solid var(--line);border-radius:18px;padding:16px 20px;color:var(--muted);font-size:14.5px;line-height:1.55;font-weight:600;margin-bottom:30px}\n.aviso-ref b{color:var(--ink)}\n.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}\n.produto{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}\n.produto:hover{transform:translateY(-6px);box-shadow:var(--sombra)}\n.produto .foto{position:relative;aspect-ratio:3/3.9;overflow:hidden;background:var(--rose-suave)}\n.produto .foto img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.8,.2,1)}\n.produto:hover .foto img{transform:scale(1.06)}\n.produto .selo{position:absolute;top:14px;left:14px;background:rgba(20,14,16,.88);color:var(--rose-claro);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:8px 13px;border-radius:99px}\n.produto .corpo{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}\n.produto h3{font-size:23px;font-weight:800;line-height:1.12}\n.produto .desc{color:var(--muted);font-size:14px;line-height:1.55;margin:0;font-weight:500;flex:1}\n.preco{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}\n.preco b{font-size:24px;font-weight:800;letter-spacing:-.02em}\n.preco small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--rose);border:1px solid var(--rose);border-radius:99px;padding:4px 9px}\n.tamanhos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}\n.tam{min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:800;font-size:14.5px;padding:8px 2px}\n.tam.ativo{background:var(--rose);border-color:var(--rose);color:#fff}\n.btn-add{width:100%;min-height:58px;border:0;border-radius:99px;background:var(--preto);color:#fff;font-weight:800;font-size:15.5px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 18px;transition:background .18s}\n.btn-add:hover{background:var(--rose)}\n.btn-add.ok{background:var(--wpp)}\n@media (prefers-color-scheme:dark){.btn-add{background:var(--rose)}.btn-add:hover{background:#b96c54}}\n.vazio{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted);font-weight:600;font-size:17px}\n\n/* ---------- sobre / vip ---------- */\n.sobre{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}\n.sobre-fotos{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}\n.sobre-fotos img{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:28px}\n.sobre-fotos .a{aspect-ratio:3/4.4}\n.sobre-fotos .col{display:grid;gap:16px}\n.sobre-fotos .col img{aspect-ratio:3/2.12}\n.sobre h2{font-size:clamp(38px,5vw,70px);font-weight:900}\n.sobre h2 em{font-style:italic;color:var(--rose)}\n.sobre p{color:var(--muted);font-size:17.5px;line-height:1.7;font-weight:500;margin:22px 0 0}\n.sobre p strong{color:var(--ink)}\n.pontos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:32px 0 36px}\n.ponto{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:20px}\n.ponto b{font-family:var(--serif);font-size:26px;display:block}\n.ponto span{color:var(--muted);font-size:13.5px;font-weight:600;line-height:1.45;display:block;margin-top:5px}\n.vip{position:relative;background:var(--preto);color:#fff;overflow:hidden}\n.vip img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;opacity:.42}\n.vip::after{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,11,13,.97) 22%,rgba(18,11,13,.72) 60%,rgba(18,11,13,.35))}\n.vip-in{position:relative;z-index:2;max-width:760px}\n.vip h2{font-size:clamp(38px,5.6vw,78px);font-weight:900}\n.vip h2 em{font-style:italic;color:var(--rose-claro)}\n.vip p{color:#eed9d0;font-size:18px;line-height:1.65;font-weight:500;margin:22px 0 34px;max-width:560px}\n.vip .hero-ctas{margin-top:0}\n\n/* ---------- galeria ---------- */\n.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}\n.galeria a{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/3.8;background:var(--rose-suave);display:block}\n.galeria a:nth-child(1){grid-row:span 2;aspect-ratio:auto}\n.galeria img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.8,.2,1)}\n.galeria a:hover img{transform:scale(1.07)}\n.galeria .insta{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(20,14,16,.88);color:#fff;font-size:12.5px;font-weight:800;padding:9px 14px;border-radius:99px}\n\n/* ---------- contato / footer ---------- */\n#contato{background:var(--bg2)}\n.contato-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}\n.contato-grid h2{font-size:clamp(38px,5.4vw,74px);font-weight:900}\n.contato-grid h2 em{font-style:italic;color:var(--rose)}\n.contato-grid .lead{color:var(--muted);font-size:17.5px;line-height:1.7;font-weight:500;margin:22px 0 0;max-width:520px}\n.canais{display:grid;gap:14px}\n.canal{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 22px;text-decoration:none;min-height:88px;transition:transform .2s,box-shadow .2s}\n.canal:hover{transform:translateY(-3px);box-shadow:var(--sombra)}\n.canal .ic{width:56px;height:56px;flex:none;border-radius:18px;display:grid;place-items:center;background:var(--rose-suave);color:var(--rose)}\n.canal b{display:block;font-size:17px}\n.canal span{color:var(--muted);font-size:14px;font-weight:600;line-height:1.45}\n.canal .seta{margin-left:auto;font-size:22px;color:var(--rose);flex:none}\nfooter{background:var(--preto);color:#dcc4ba;padding:64px 0 34px}\n.footer-in{display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;justify-content:space-between}\n.footer-in .marca{margin:0;color:#fff}\nfooter p{font-size:14.5px;line-height:1.65;font-weight:500;max-width:360px;margin:16px 0 0}\n.footer-links{display:flex;flex-wrap:wrap;gap:8px}\n.footer-links a{min-height:52px;display:inline-flex;align-items:center;padding:0 20px;border:1px solid rgba(233,184,164,.35);border-radius:99px;text-decoration:none;font-weight:700;font-size:14.5px;color:#f0ded6}\n.footer-links a:hover{background:rgba(233,184,164,.15)}\n.footer-base{border-top:1px solid rgba(233,184,164,.18);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:13.5px;font-weight:600;color:#b99c92}\n.knj{min-height:54px;display:inline-flex;align-items:center;gap:9px;padding:0 24px;border-radius:99px;background:#fff;color:var(--preto);text-decoration:none;font-weight:800;font-size:14.5px}\n.knj:hover{background:var(--rose-claro)}\n\n/* ---------- sacola ---------- */\n#veu{position:fixed;inset:0;background:rgba(14,8,10,.62);z-index:120;opacity:0;visibility:hidden;transition:.35s}\n#veu.aberto{opacity:1;visibility:visible}\n#sacola{position:fixed;top:0;right:0;bottom:0;z-index:130;width:min(470px,100vw);background:var(--bg);color:var(--ink);transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-30px 0 70px rgba(0,0,0,.35)}\n#sacola.aberta{transform:none}\n.sacola-topo{display:flex;align-items:center;gap:14px;padding:20px 22px;border-bottom:1px solid var(--line)}\n.sacola-topo h2{font-size:30px;font-weight:900;flex:1}\n.sacola-topo h2 em{color:var(--rose);font-style:italic}\n.fechar{width:54px;height:54px;flex:none;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;font-weight:800}\n.sacola-itens{flex:1;overflow-y:auto;padding:18px 22px;display:flex;flex-direction:column;gap:16px}\n.item{display:grid;grid-template-columns:82px 1fr;gap:15px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:13px}\n.item img{width:82px;height:112px;object-fit:cover;object-position:top center;border-radius:14px}\n.item h3{font-size:18px;font-weight:800;line-height:1.15}\n.item .meta{color:var(--muted);font-size:13px;font-weight:700;margin:5px 0 0}\n.item .valor{font-weight:800;margin:7px 0 0;font-size:16px}\n.item-controles{display:flex;align-items:center;gap:8px;margin-top:11px;flex-wrap:wrap}\n.qtd{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:99px;overflow:hidden}\n.qtd button{width:50px;height:50px;border:0;background:transparent;color:var(--ink);font-size:20px;font-weight:800}\n.qtd b{min-width:34px;text-align:center;font-size:16px}\n.tirar{min-height:50px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);font-weight:800;font-size:13.5px}\n.tirar:hover{color:#c0392b;border-color:#c0392b}\n.sacola-vazia{text-align:center;padding:56px 16px;color:var(--muted)}\n.sacola-vazia .grande{font-family:var(--serif);font-size:30px;font-weight:800;color:var(--ink);margin:0 0 10px}\n.sacola-vazia p{font-weight:600;line-height:1.6;margin:0 0 26px}\n.sacola-pe{border-top:1px solid var(--line);padding:20px 22px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--card)}\n.sacola-pe .linha{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:6px}\n.sacola-pe .linha span{font-weight:700;color:var(--muted);font-size:14px}\n.sacola-pe .linha b{font-size:27px;letter-spacing:-.02em}\n.sacola-pe .nota{font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.55;margin:0 0 16px}\n.sacola-pe .btn{width:100%}\n.btn-copiar{width:100%;min-height:54px;margin-top:10px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:800;font-size:14.5px}\n#toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,140%);z-index:180;background:var(--preto);color:#fff;font-weight:700;font-size:14.5px;padding:17px 24px;border-radius:99px;box-shadow:0 20px 50px rgba(0,0,0,.35);transition:transform .45s cubic-bezier(.2,.8,.2,1);max-width:92vw;text-align:center;border:1px solid rgba(233,184,164,.4)}\n#toast.mostra{transform:translate(-50%,0)}\n.wpp-flutuante{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:80;width:62px;height:62px;border-radius:50%;background:var(--wpp);color:#fff;display:grid;place-items:center;box-shadow:0 16px 38px rgba(20,120,60,.45);text-decoration:none}\n\n/* ---------- responsivo ---------- */\n@media (max-width:1180px){\n  .grade{grid-template-columns:repeat(3,1fr)}\n  .cat{min-height:420px}\n  nav a{padding:0 11px}\n}\n@media (max-width:900px){\n  nav{display:none}\n  .cats{grid-template-columns:1fr 1fr}\n  .cat:nth-child(2),.cat:nth-child(4){margin-top:0}\n  .cat{min-height:380px}\n  .grade{grid-template-columns:1fr 1fr}\n  .filtros{grid-template-columns:repeat(3,1fr)}\n  .sobre,.contato-grid{grid-template-columns:1fr}\n  .galeria{grid-template-columns:1fr 1fr}\n  .galeria a:nth-child(1){grid-row:auto;aspect-ratio:3/3.8}\n  .hero-fotos{grid-template-columns:1fr 1fr}\n  .hero-fotos figure:nth-child(3){display:none}\n  .hero::after{background:linear-gradient(0deg,rgba(18,11,13,.97) 8%,rgba(18,11,13,.82) 52%,rgba(18,11,13,.35) 100%)}\n  .hero-in{padding-top:clamp(220px,42vw,340px)}\n}\n@media (max-width:560px){\n  .marca b{font-size:21px}.marca img{width:52px;height:52px}\n  .btn-sacola{padding:0 17px;min-height:54px}\n  .btn-sacola .rotulo{display:none}\n  .hero-fotos{grid-template-columns:1fr}\n  .hero-fotos figure:nth-child(2){display:none}\n  .hero-fotos img{object-position:center 12%}\n  .hero h1{font-size:clamp(50px,15vw,68px)}\n  .hero-ctas{display:grid;grid-template-columns:1fr;gap:12px}\n  .hero-ctas .btn{width:100%;min-height:60px}\n  .cats{grid-template-columns:1fr}\n  .cat{min-height:340px}\n  .grade{grid-template-columns:1fr}\n  .produto .foto{aspect-ratio:3/3.4}\n  .filtros{grid-template-columns:1fr 1fr}\n  .filtro{min-height:56px}\n  .pontos{grid-template-columns:1fr 1fr;gap:10px}\n  .ponto{padding:16px}.ponto b{font-size:21px}\n  .galeria{gap:10px}\n  .titulo p{font-size:15.5px}\n  .item{grid-template-columns:74px 1fr}\n  .item img{width:74px;height:102px}\n  .footer-links a{flex:1;justify-content:center}\n  .knj{width:100%;justify-content:center;min-height:58px}\n}\n@media (prefers-reduced-motion:reduce){\n  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}\n  html{scroll-behavior:auto}\n}\n</style>\n</head>\n<body>\n\n<div id=\"intro\" role=\"dialog\" aria-label=\"Lorena Modas\">\n  <div class=\"fotos\" aria-hidden=\"true\">\n    <img src=\"{{f0}}\" alt=\"\">\n    <img src=\"{{f1}}\" alt=\"\">\n    <img src=\"{{f2}}\" alt=\"\">\n  </div>\n  <div class=\"intro-miolo\">\n    <img class=\"logo\" src=\"{{f3}}\" alt=\"{{f4}}\">\n    <h2>{{f5}} <em>{{f6}}</em></h2>\n    <p>{{f7}}</p>\n    <div class=\"intro-barra\" aria-hidden=\"true\"><i></i></div>\n  </div>\n</div>\n\n<header>\n  <div class=\"wrap header-in\">\n    <a class=\"marca\" href=\"#topo\" aria-label=\"Lorena Modas — início\">\n      <img src=\"{{f8}}\" alt=\"{{f9}}\">\n      <span><b>{{f10}} <em>{{f11}}</em></b><small>{{f12}}</small></span>\n    </a>\n    <nav aria-label=\"Navegação\">\n      <a href=\"#colecoes\">{{f13}}</a>\n      <a href=\"#loja\">{{f14}}</a>\n      <a href=\"#sobre\">{{f15}}</a>\n      <a href=\"#galeria\">{{f16}}</a>\n      <a href=\"#contato\">{{f17}}</a>\n    </nav>\n    <button class=\"btn-sacola\" id=\"abrirSacola\" type=\"button\" aria-label=\"Abrir a sacola\">\n      <svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 7h15l-1.5 9h-12z\"/><path d=\"M6 7L5 3H2\"/><circle cx=\"9\" cy=\"20\" r=\"1.6\"/><circle cx=\"18\" cy=\"20\" r=\"1.6\"/></svg>\n      <span class=\"rotulo\">{{f18}}</span><span class=\"n\" id=\"sacolaN\" hidden>{{f19}}</span>\n    </button>\n  </div>\n</header>\n\n<main id=\"topo\">\n  <div class=\"hero\">\n    <div class=\"hero-fotos\" aria-hidden=\"true\">\n      <figure><img src=\"{{f20}}\" alt=\"\"></figure>\n      <figure><img src=\"{{f21}}\" alt=\"\"></figure>\n      <figure><img src=\"{{f22}}\" alt=\"\"></figure>\n    </div>\n    <div class=\"wrap hero-in\">\n      <span class=\"tag\">{{f23}}</span>\n      <h1>{{f24}} <em>{{f25}}</em></h1>\n      <p class=\"frase\">{{f26}} <strong>{{f27}}</strong>{{f28}} <strong>{{f29}}</strong>{{f30}}</p>\n      <div class=\"hero-ctas\">\n        <a class=\"btn btn-rose\" href=\"#loja\">{{f31}}\n          <svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>\n        <a class=\"btn btn-claro\" href=\"{{WhatsApp}}\" target=\"_blank\" rel=\"noopener\">{{f32}}</a>\n      </div>\n      <div class=\"hero-selos\">\n        <span><b>{{f33}}</b> {{f34}}</span>\n        <span><b>{{f35}}</b> {{f36}}</span>\n        <span><b>{{f37}}</b> {{f38}}</span>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"faixa\" aria-hidden=\"true\"><div class=\"faixa-trilho\" id=\"faixa1\"></div></div>\n\n  <section id=\"colecoes\">\n    <div class=\"wrap\">\n      <div class=\"titulo reveal\">\n        <h2>{{f39}} <em>{{f40}}</em></h2>\n        <p>{{f41}}</p>\n      </div>\n      <div class=\"cats\">\n        <button class=\"cat reveal\" type=\"button\" data-ir=\"{{f42}}\">\n          <img src=\"{{f43}}\" alt=\"{{f44}}\">\n          <span class=\"txt\"><h3>{{f45}}</h3><p>{{f46}}</p><span class=\"vai\">{{f47}}</span></span>\n        </button>\n        <button class=\"cat reveal\" type=\"button\" data-ir=\"{{f48}}\">\n          <img src=\"{{f49}}\" alt=\"{{f50}}\">\n          <span class=\"txt\"><h3>{{f51}}</h3><p>{{f52}}</p><span class=\"vai\">{{f53}}</span></span>\n        </button>\n        <button class=\"cat reveal\" type=\"button\" data-ir=\"{{f54}}\">\n          <img src=\"{{f55}}\" alt=\"{{f56}}\">\n          <span class=\"txt\"><h3>{{f57}}</h3><p>{{f58}}</p><span class=\"vai\">{{f59}}</span></span>\n        </button>\n        <button class=\"cat reveal\" type=\"button\" data-ir=\"{{f60}}\">\n          <img src=\"{{f61}}\" alt=\"{{f62}}\">\n          <span class=\"txt\"><h3>{{f63}}</h3><p>{{f64}}</p><span class=\"vai\">{{f65}}</span></span>\n        </button>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"loja\">\n    <div class=\"wrap\">\n      <div class=\"titulo reveal\">\n        <h2>{{f66}} <em>{{f67}}</em></h2>\n        <p>{{f68}}</p>\n      </div>\n      <div class=\"filtros\" id=\"filtros\" role=\"group\" aria-label=\"Filtrar por categoria\"></div>\n      <div class=\"aviso-ref\">\n        <span aria-hidden=\"true\">{{f69}}</span>\n        <span><b>{{f70}}</b> {{f71}}</span>\n      </div>\n      <div class=\"grade\" id=\"grade\"></div>\n    </div>\n  </section>\n\n  <div class=\"faixa preta\" aria-hidden=\"true\"><div class=\"faixa-trilho\" id=\"faixa2\"></div></div>\n\n  <section id=\"sobre\">\n    <div class=\"wrap sobre\">\n      <div class=\"sobre-fotos reveal\">\n        <img class=\"a\" src=\"{{f72}}\" alt=\"{{f73}}\">\n        <div class=\"col\">\n          <img src=\"{{f74}}\" alt=\"{{f75}}\">\n          <img src=\"{{f76}}\" alt=\"{{f77}}\">\n        </div>\n      </div>\n      <div class=\"reveal\">\n        <h2>{{f78}} <em>{{f79}}</em></h2>\n        <p>{{f80}} <strong>{{f81}}</strong> {{f82}}</p>\n        <p>{{f83}} <strong>{{f84}}</strong> {{f85}}</p>\n        <div class=\"pontos\">\n          <div class=\"ponto\"><b>{{f86}}</b><span>{{f87}}</span></div>\n          <div class=\"ponto\"><b>{{f88}}</b><span>{{f89}}</span></div>\n          <div class=\"ponto\"><b>{{f90}}</b><span>{{f91}}</span></div>\n          <div class=\"ponto\"><b>{{f92}}</b><span>{{f93}}</span></div>\n        </div>\n        <div class=\"hero-ctas\" style=\"margin-top:0\">\n          <a class=\"btn btn-rose\" href=\"#loja\">{{f94}}</a>\n          <a class=\"btn btn-preto\" href=\"{{Instagram}}\" target=\"_blank\" rel=\"noopener\">{{f95}}</a>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"vip\">\n    <img class=\"fundo\" src=\"{{f96}}\" alt=\"\" aria-hidden=\"true\">\n    <div class=\"wrap vip-in reveal\">\n      <h2>{{f97}} <em>{{f98}}</em></h2>\n      <p>{{f99}}</p>\n      <div class=\"hero-ctas\">\n        <a class=\"btn btn-wpp\" href=\"{{Grupo VIP}}\" target=\"_blank\" rel=\"noopener\">{{f100}}</a>\n        <a class=\"btn btn-claro\" href=\"{{WhatsApp}}\" target=\"_blank\" rel=\"noopener\">{{f101}}</a>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"galeria\">\n    <div class=\"wrap\">\n      <div class=\"titulo reveal\">\n        <h2>{{f102}} <em>{{f103}}</em></h2>\n        <p>{{f104}}</p>\n      </div>\n      <div class=\"galeria\" id=\"galeriaGrade\"></div>\n    </div>\n  </section>\n\n  <section id=\"contato\">\n    <div class=\"wrap contato-grid\">\n      <div class=\"reveal\">\n        <h2>{{f105}} <em>{{f106}}</em></h2>\n        <p class=\"lead\">{{f107}} <strong>{{f108}}</strong>{{f109}}</p>\n        <div class=\"hero-selos\" style=\"margin-top:30px\">\n          <span style=\"background:var(--card);color:var(--ink);border-color:var(--line)\"><b style=\"color:var(--rose)\">{{f110}}</b></span>\n          <span style=\"background:var(--card);color:var(--ink);border-color:var(--line)\">{{f111}}</span>\n          <span style=\"background:var(--card);color:var(--ink);border-color:var(--line)\">{{f112}}</span>\n        </div>\n      </div>\n      <div class=\"canais reveal\">\n        <a class=\"canal\" href=\"{{WhatsApp}}\" target=\"_blank\" rel=\"noopener\">\n          <span class=\"ic\"><svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.4 11.4 0 0 0 4.4 4c1.7.8 2.3.9 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z\"/></svg></span>\n          <span><b>{{f113}}</b><span>{{f114}}</span></span><span class=\"seta\">{{f115}}</span>\n        </a>\n        <a class=\"canal\" href=\"{{Grupo VIP}}\" target=\"_blank\" rel=\"noopener\">\n          <span class=\"ic\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 15.4 7.2 17.9l.9-5.4L4.2 8.7l5.4-.8z\"/></svg></span>\n          <span><b>{{f116}}</b><span>{{f117}}</span></span><span class=\"seta\">{{f118}}</span>\n        </a>\n        <a class=\"canal\" href=\"{{Instagram}}\" target=\"_blank\" rel=\"noopener\">\n          <span class=\"ic\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.2\" cy=\"6.8\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/></svg></span>\n          <span><b>{{f119}}</b><span>{{f120}}</span></span><span class=\"seta\">{{f121}}</span>\n        </a>\n        <div class=\"canal\" style=\"cursor:default\">\n          <span class=\"ic\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.8\"/></svg></span>\n          <span><b>{{f122}}</b><span>{{f123}}</span></span>\n        </div>\n      </div>\n    </div>\n  </section>\n</main>\n\n<footer>\n  <div class=\"wrap\">\n    <div class=\"footer-in\">\n      <div>\n        <a class=\"marca\" href=\"#topo\">\n          <img src=\"{{f124}}\" alt=\"{{f125}}\">\n          <span><b>{{f126}} <em>{{f127}}</em></b><small>{{f128}}</small></span>\n        </a>\n        <p>{{f129}}</p>\n      </div>\n      <div class=\"footer-links\">\n        <a href=\"#colecoes\">{{f130}}</a><a href=\"#loja\">{{f131}}</a><a href=\"#sobre\">{{f132}}</a>\n        <a href=\"{{Instagram}}\" target=\"_blank\" rel=\"noopener\">{{f133}}</a>\n        <a href=\"{{WhatsApp}}\" target=\"_blank\" rel=\"noopener\">{{f134}}</a>\n      </div>\n    </div>\n    <div class=\"footer-base\">\n      <span>{{f135}}</span>\n      <a class=\"knj\" href=\"{{Créditos}}\" target=\"_blank\" rel=\"noopener\">{{f136}}\n        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></a>\n    </div>\n  </div>\n</footer>\n\n<a class=\"wpp-flutuante\" href=\"{{WhatsApp}}\" target=\"_blank\" rel=\"noopener\" aria-label=\"Chamar a Lorena Modas no WhatsApp\">\n  <svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.4 11.4 0 0 0 4.4 4c1.7.8 2.3.9 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z\"/></svg>\n</a>\n\n<div id=\"veu\"></div>\n<aside id=\"sacola\" aria-label=\"Sua sacola\" aria-hidden=\"true\">\n  <div class=\"sacola-topo\">\n    <h2>{{f137}} <em>{{f138}}</em></h2>\n    <button class=\"fechar\" id=\"fecharSacola\" type=\"button\" aria-label=\"Fechar a sacola\">{{f139}}</button>\n  </div>\n  <div class=\"sacola-itens\" id=\"sacolaItens\"></div>\n  <div class=\"sacola-pe\" id=\"sacolaPe\" hidden>\n    <div class=\"linha\"><span>{{f140}}</span><b id=\"sacolaTotal\">{{f141}}</b></div>\n    <p class=\"nota\">{{f142}}</p>\n    <button class=\"btn btn-wpp\" id=\"finalizar\" type=\"button\">{{f143}}</button>\n    <button class=\"btn-copiar\" id=\"copiarPedido\" type=\"button\">{{f144}}</button>\n  </div>\n</aside>\n<div id=\"toast\" role=\"status\" aria-live=\"polite\"></div>\n\n<script>\nvar WHATSAPP = {{WA_JSON}};\n\n/* ============================================================\n   CATÁLOGO — lista única e substituível.\n   Para trocar o catálogo, edite só este array: nome, categoria,\n   foto (em assets/), descrição e precoRef (valor de REFERÊNCIA,\n   nunca apresentado como preço real da loja).\n   ============================================================ */\nvar PRODUTOS = {{PRODUTOS}};\n\nvar GALERIA = {{GALERIA}};\n\nvar TAMANHOS = {{TAMANHOS}};\nvar categoriaAtual = \"Tudo\";\nvar tamanhoEscolhido = {};\nvar sacola = []; /* {id, tam, qtd} — só nesta sessão */\n\nfunction reais(v){ return v.toLocaleString(\"pt-BR\",{style:\"currency\",currency:\"BRL\"}); }\nfunction produto(id){ for(var i=0;i<PRODUTOS.length;i++) if(PRODUTOS[i].id===id) return PRODUTOS[i]; }\nfunction esc(s){ return String(s).replace(/[&<>\"']/g,function(c){return {\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\",\"'\":\"&#39;\"}[c];}); }\n\nvar toastTimer;\nfunction toast(msg){\n  var t=document.getElementById(\"toast\"); t.textContent=msg; t.classList.add(\"mostra\");\n  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove(\"mostra\");},3200);\n}\n\n/* faixas em movimento */\nfunction encheFaixa(el, itens){\n  var metade = itens.map(function(i){ return \"<span>\"+i+\" <i>✦</i></span>\"; }).join(\"\");\n  el.innerHTML = metade + metade + metade + metade;\n}\nencheFaixa(document.getElementById(\"faixa1\"), {{faixa1}}.map(esc));\nencheFaixa(document.getElementById(\"faixa2\"), {{faixa2}}.map(esc));\n\n/* filtros + grade */\nvar CATEGORIAS = {{CATEGORIAS}};\nfunction desenhaFiltros(){\n  document.getElementById(\"filtros\").innerHTML = CATEGORIAS.map(function(c){\n    return '<button type=\"button\" class=\"filtro'+(c===categoriaAtual?\" ativo\":\"\")+'\" data-cat=\"'+esc(c)+'\" aria-pressed=\"'+(c===categoriaAtual)+'\">'+esc(c)+\"</button>\";\n  }).join(\"\");\n}\nfunction desenhaGrade(){\n  var lista = PRODUTOS.filter(function(p){ return categoriaAtual===\"Tudo\" || p.cat===categoriaAtual; });\n  var g = document.getElementById(\"grade\");\n  if(!lista.length){ g.innerHTML = '<p class=\"vazio\">Nenhuma peça nesta categoria por enquanto. Chame a loja no WhatsApp!</p>'; return; }\n  g.innerHTML = lista.map(function(p){\n    var tam = tamanhoEscolhido[p.id] || (TAMANHOS.includes(\"M\")?\"M\":TAMANHOS[0]);\n    return '<article class=\"produto\">'\n      + '<div class=\"foto\"><img src=\"'+esc(p.foto)+'\" alt=\"'+esc(p.nome)+' — Lorena Modas\" loading=\"lazy\"><span class=\"selo\">'+esc(p.cat)+\"</span></div>\"\n      + '<div class=\"corpo\"><h3>'+esc(p.nome)+'</h3><p class=\"desc\">'+esc(p.desc)+\"</p>\"\n      + '<div class=\"preco\"><b>'+reais(p.precoRef)+'</b><small>referência</small></div>'\n      + '<div class=\"tamanhos\" role=\"group\" aria-label=\"Tamanho de '+esc(p.nome)+'\">'\n      + TAMANHOS.map(function(t){ return '<button type=\"button\" class=\"tam'+(t===tam?\" ativo\":\"\")+'\" data-tam=\"'+t+'\" data-prod=\"'+p.id+'\" aria-pressed=\"'+(t===tam)+'\">'+t+\"</button>\"; }).join(\"\")\n      + \"</div>\"\n      + '<button type=\"button\" class=\"btn-add\" data-add=\"'+p.id+'\">Adicionar à sacola</button>'\n      + \"</div></article>\";\n  }).join(\"\");\n}\ndocument.getElementById(\"filtros\").addEventListener(\"click\", function(e){\n  var b = e.target.closest(\"[data-cat]\"); if(!b) return;\n  categoriaAtual = b.getAttribute(\"data-cat\"); desenhaFiltros(); desenhaGrade();\n});\ndocument.getElementById(\"grade\").addEventListener(\"click\", function(e){\n  var t = e.target.closest(\"[data-tam]\");\n  if(t){\n    tamanhoEscolhido[t.getAttribute(\"data-prod\")] = t.getAttribute(\"data-tam\");\n    var grupo = t.parentElement;\n    Array.prototype.forEach.call(grupo.children, function(c){ c.classList.toggle(\"ativo\", c===t); c.setAttribute(\"aria-pressed\", c===t); });\n    return;\n  }\n  var a = e.target.closest(\"[data-add]\"); if(!a) return;\n  var id = a.getAttribute(\"data-add\"), tam = tamanhoEscolhido[id] || (TAMANHOS.includes(\"M\")?\"M\":TAMANHOS[0]);\n  var existente = null;\n  sacola.forEach(function(i){ if(i.id===id && i.tam===tam) existente=i; });\n  if(existente) existente.qtd++; else sacola.push({id:id, tam:tam, qtd:1});\n  desenhaSacola();\n  a.classList.add(\"ok\"); a.textContent = \"Na sacola ✓ tamanho \" + tam;\n  setTimeout(function(){ a.classList.remove(\"ok\"); a.textContent = \"Adicionar à sacola\"; }, 1600);\n  toast(produto(id).nome + \" (\" + tam + \") entrou na sua sacola.\");\n});\ndocument.querySelectorAll(\"[data-ir]\").forEach(function(b){\n  b.addEventListener(\"click\", function(){\n    categoriaAtual = b.getAttribute(\"data-ir\"); desenhaFiltros(); desenhaGrade();\n    document.getElementById(\"loja\").scrollIntoView({behavior:\"smooth\"});\n  });\n});\n\n/* galeria */\ndocument.getElementById(\"galeriaGrade\").innerHTML = GALERIA.map(function(f){\n  return '<a href=\"'+esc(f.url)+'\" target=\"_blank\" rel=\"noopener\"><img src=\"'+esc(f.foto)+'\" alt=\"'+esc(f.alt)+'\" loading=\"lazy\"><span class=\"insta\">@_lorenamodas_ · '+esc(f.rotulo)+\"</span></a>\";\n}).join(\"\");\n\n/* sacola */\nfunction totalSacola(){ return sacola.reduce(function(s,i){ return s + produto(i.id).precoRef * i.qtd; }, 0); }\nfunction desenhaSacola(){\n  var n = sacola.reduce(function(s,i){ return s+i.qtd; }, 0);\n  var selo = document.getElementById(\"sacolaN\");\n  selo.textContent = n; selo.hidden = n===0;\n  var caixa = document.getElementById(\"sacolaItens\"), pe = document.getElementById(\"sacolaPe\");\n  if(!sacola.length){\n    pe.hidden = true;\n    caixa.innerHTML = '<div class=\"sacola-vazia\"><p class=\"grande\">Sua sacola está vazia</p><p>Escolha uma peça da coleção, o seu tamanho, e monte o look completo por aqui.</p><button class=\"btn btn-rose\" type=\"button\" id=\"verColecao\" style=\"width:100%\">Ver a coleção</button></div>';\n    var v = document.getElementById(\"verColecao\");\n    if(v) v.addEventListener(\"click\", function(){ fechaSacola(); document.getElementById(\"loja\").scrollIntoView({behavior:\"smooth\"}); });\n    return;\n  }\n  pe.hidden = false;\n  caixa.innerHTML = sacola.map(function(i, idx){\n    var p = produto(i.id);\n    return '<div class=\"item\"><img src=\"'+esc(p.foto)+'\" alt=\"'+esc(p.nome)+'\">'\n      + \"<div><h3>\"+esc(p.nome)+'</h3><p class=\"meta\">Tamanho '+i.tam+\" · \"+esc(p.cat)+\"</p>\"\n      + '<p class=\"valor\">'+reais(p.precoRef*i.qtd)+' <span style=\"color:var(--muted);font-size:12px;font-weight:700\">referência</span></p>'\n      + '<div class=\"item-controles\"><span class=\"qtd\">'\n      + '<button type=\"button\" data-menos=\"'+idx+'\" aria-label=\"Diminuir quantidade de '+esc(p.nome)+'\">−</button><b>'+i.qtd+\"</b>\"\n      + '<button type=\"button\" data-mais=\"'+idx+'\" aria-label=\"Aumentar quantidade de '+esc(p.nome)+'\">+</button></span>'\n      + '<button type=\"button\" class=\"tirar\" data-tirar=\"'+idx+'\">Remover</button></div>'\n      + \"</div></div>\";\n  }).join(\"\");\n  document.getElementById(\"sacolaTotal\").textContent = reais(totalSacola());\n}\ndocument.getElementById(\"sacolaItens\").addEventListener(\"click\", function(e){\n  var mais=e.target.closest(\"[data-mais]\"), menos=e.target.closest(\"[data-menos]\"), tirar=e.target.closest(\"[data-tirar]\");\n  if(mais) sacola[+mais.getAttribute(\"data-mais\")].qtd++;\n  else if(menos){ var i=+menos.getAttribute(\"data-menos\"); sacola[i].qtd--; if(sacola[i].qtd<1) sacola.splice(i,1); }\n  else if(tirar) sacola.splice(+tirar.getAttribute(\"data-tirar\"),1);\n  else return;\n  desenhaSacola();\n});\nfunction abreSacola(){\n  document.getElementById(\"sacola\").classList.add(\"aberta\");\n  document.getElementById(\"sacola\").setAttribute(\"aria-hidden\",\"false\");\n  document.getElementById(\"veu\").classList.add(\"aberto\");\n  document.body.style.overflow=\"hidden\";\n}\nfunction fechaSacola(){\n  document.getElementById(\"sacola\").classList.remove(\"aberta\");\n  document.getElementById(\"sacola\").setAttribute(\"aria-hidden\",\"true\");\n  document.getElementById(\"veu\").classList.remove(\"aberto\");\n  document.body.style.overflow=\"\";\n}\ndocument.getElementById(\"abrirSacola\").addEventListener(\"click\", abreSacola);\ndocument.getElementById(\"fecharSacola\").addEventListener(\"click\", fechaSacola);\ndocument.getElementById(\"veu\").addEventListener(\"click\", fechaSacola);\ndocument.addEventListener(\"keydown\", function(e){ if(e.key===\"Escape\"){ fechaSacola(); fechaIntro(); } });\n\nfunction textoPedido(){\n  var linhas = [\"Olá, Lorena Modas! Montei minha sacola no site e quero confirmar este pedido:\", \"\"];\n  sacola.forEach(function(i){\n    var p = produto(i.id);\n    linhas.push(\"• \" + i.qtd + \"x \" + p.nome + \" — tamanho \" + i.tam + \" (\" + reais(p.precoRef*i.qtd) + \" de referência)\");\n  });\n  linhas.push(\"\", \"Total de referência: \" + reais(totalSacola()));\n  linhas.push(\"Podem confirmar o valor, as cores disponíveis e como fica a entrega? Obrigada!\");\n  return linhas.join(\"\\n\");\n}\nfunction copia(texto, depois){\n  function fim(ok){ if(depois) depois(ok); }\n  if(navigator.clipboard && navigator.clipboard.writeText){\n    navigator.clipboard.writeText(texto).then(function(){ fim(true); }, function(){ fim(false); });\n  } else {\n    var ta=document.createElement(\"textarea\"); ta.value=texto; ta.style.position=\"fixed\"; ta.style.opacity=\"0\";\n    document.body.appendChild(ta); ta.select();\n    var ok=false; try{ ok=document.execCommand(\"copy\"); }catch(e){}\n    ta.remove(); fim(ok);\n  }\n}\ndocument.getElementById(\"copiarPedido\").addEventListener(\"click\", function(){\n  if(!sacola.length) return;\n  copia(textoPedido(), function(ok){ toast(ok ? \"Pedido copiado! Cole na conversa do WhatsApp.\" : \"Não consegui copiar — tire um print da sacola.\"); });\n});\ndocument.getElementById(\"finalizar\").addEventListener(\"click\", function(){\n  if(!sacola.length) return;\n  copia(textoPedido(), function(ok){\n    toast(ok ? \"Pedido copiado! Abrindo o WhatsApp da loja — é só colar.\" : \"Abrindo o WhatsApp da loja.\");\n    setTimeout(function(){ window.open(WHATSAPP, \"_blank\", \"noopener\"); }, 450);\n  });\n});\n\n/* reveal on scroll */\nvar observador = new IntersectionObserver(function(entradas){\n  entradas.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add(\"viu\"); observador.unobserve(en.target); } });\n}, {threshold:.12});\ndocument.querySelectorAll(\".reveal\").forEach(function(el){ observador.observe(el); });\n\n/* intro que fecha sozinha */\nvar introFechou = false;\nfunction fechaIntro(){\n  if(introFechou) return; introFechou = true;\n  document.getElementById(\"intro\").classList.add(\"saiu\");\n}\ndocument.getElementById(\"intro\").addEventListener(\"click\", fechaIntro);\nsetTimeout(fechaIntro, 2850);\n\ndesenhaFiltros(); desenhaGrade(); desenhaSacola();\n</script>\n</body>\n</html>\n"
+}
