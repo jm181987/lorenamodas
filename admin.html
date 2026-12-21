@@ -1,0 +1,113 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lorena Modas · Administração</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7f4;color:#322428;font:16px system-ui}header,main,form{max-width:1080px;margin:auto;padding:22px}form{max-width:410px;margin:14vh auto}h1,h2{font:normal 32px Georgia;margin:0 0 18px}i{color:#a1435d}button,input,textarea,select{font:inherit;border:1px solid #d9cfc9;border-radius:8px;padding:11px;background:white;color:inherit;max-width:100%}input,textarea{width:100%;margin-top:6px}button,select{cursor:pointer}button:hover,button.primary{background:#702e42;color:white}header{position:sticky;top:0;background:#faf7f4;z-index:1;border-bottom:1px solid #ded4cf}nav{display:flex;flex-wrap:wrap;gap:7px}label{display:block;font-size:14px;margin:14px 0}article{background:white;border:1px solid #e1d9d5;border-radius:16px;padding:20px;margin:16px 0}img{display:block;width:130px;max-height:190px;object-fit:contain;margin:10px 0}dialog{width:95vw;height:95vh;border:0}iframe{width:100%;height:90%;border:0}output{display:block;color:#99264a;margin-top:9px}textarea.code{font:14px monospace;height:60vh}summary{font-weight:600;cursor:pointer;padding:8px}small{color:#765d65}
+</style>
+<form><h1>Lorena <i>Modas</i></h1>Administração da loja<label>Senha<input type=password autocomplete=current-password required></label><button class=primary>Entrar</button><output></output></form>
+<div hidden id=app><header><nav><select aria-label="Seção"></select><button id=preview>Visualizar</button><button class=primary id=publish>Publicar</button><button id=restore>Versão anterior</button><button id=exit>Sair</button></nav><output></output></header><main></main></div>
+<dialog><button onclick="this.parentNode.close()">Voltar à edição</button><iframe sandbox="allow-scripts" title="Prévia"></iframe></dialog>
+<script>
+const $=s=>document.querySelector(s), menu=$('select'), main=$('main')
+let token,d,rev,dirty=false,pending=0
+function note(msg){$(token&&d?'header output':'form output').textContent=msg}
+function changed(){dirty=true;note('Alterações ainda não publicadas')}
+window.onbeforeunload=e=>{if(dirty)e.preventDefault()}
+async function request(path,body={}){
+ try{
+  if(pending)throw Error('Aguarde o envio das imagens')
+  const res=await fetch('/'+path,{method:'POST',headers:{'X-Admin':token,'Content-Type':'application/json'},body:JSON.stringify(body)})
+  const text=await res.text()
+  if(!res.ok)throw Error(text.slice(0,180))
+  return text
+ }catch(e){note(e.message);throw e}
+}
+function el(parent,tag,text=''){
+ const n=document.createElement(tag);parent.append(n);n.textContent=text;return n
+}
+function button(parent,title,fn){el(parent,'button',title).onclick=fn}
+async function load(path){
+ const data=JSON.parse(await request(path))
+ ;[rev,d]=data
+ $('form').hidden=true;$('#app').hidden=false
+ menu.replaceChildren()
+ for(const section of ['Produtos','Galeria','Configurações',...new Set(Object.values(d.campos).map(f=>f[0])),'Modelo HTML'])el(menu,'option',section)
+ draw()
+ if(path==='previous')changed()
+ else note('Versão '+rev)
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault()
+ token=btoa(String.fromCharCode(...new TextEncoder().encode($('input').value)))
+ await load('load');$('input').value=''
+}
+$('#exit').onclick=()=>location.reload()
+$('#restore').onclick=()=>{if(confirm('Substituir o rascunho pela versão anterior? Para confirmar, publique depois.'))load('previous')}
+$('#preview').onclick=async()=>{
+ $('iframe').srcdoc=await request('preview',[rev,d]);$('dialog').showModal()
+}
+$('#publish').onclick=async()=>{
+ if(!confirm('Publicar na loja agora?'))return
+ const snapshot=JSON.stringify(d)
+ rev=Number(await request('save',[rev,d]))
+ dirty=snapshot!==JSON.stringify(d)
+ note(dirty?'Há novas alterações pendentes':'Publicado · versão '+rev)
+}
+function field(parent,obj,key,title,type='text'){
+ const label=el(parent,'label',title),v=obj[key],list=Array.isArray(v)
+ const input=el(label,type==='code'||type==='long'||v.length>75?'textarea':'input')
+ if(type==='code')input.className='code'
+ if(type==='price'){input.type='number';input.min=0;input.step='.01'}
+ input.value=list?v.join(', '):v
+ let img
+ input.oninput=()=>{
+  obj[key]=list?input.value.split(',').map(s=>s.trim()).filter(Boolean):type==='price'?Number(input.value):input.value
+  if(img)img.src=input.value
+  changed()
+ }
+ if(type==='photo'){
+  img=el(parent,'img');if(v)img.src=v
+  const file=el(parent,'input');file.type='file';file.accept='image/png,image/jpeg,image/webp'
+  file.onchange=()=>{
+   const f=file.files[0];if(!f)return
+   if(f.size>3000000||!['image/png','image/jpeg','image/webp'].includes(f.type))return note('Use JPG, PNG ou WebP até 3 MB')
+   const reader=new FileReader();pending++
+   reader.onloadend=()=>{pending--;if(reader.result){input.value=reader.result;input.oninput()}else note('Erro na leitura')}
+   reader.readAsDataURL(f)
+  }
+ }
+}
+function draw(){
+ main.replaceChildren()
+ const s=menu.value
+ el(main,'h2',s)
+ if(s==='Configurações'){
+  el(main,'small','Separe listas por vírgulas. Mantenha Tudo como primeira categoria. Use os mesmos nomes nos produtos e nos atalhos de colecoes.')
+  for(const k of ['Título','Descrição','WhatsApp','Grupo VIP','Instagram','Créditos','CATEGORIAS','TAMANHOS','faixa1','faixa2'])field(main,d,k,k)
+ }else if(s==='Modelo HTML'){
+  el(main,'small','Avançado · Inclui CSS e JavaScript. Preserve os marcadores {{…}}. Use somente código confiável e confira a prévia.')
+  field(main,d,'modelo','Documento','code')
+ }else if(s==='Produtos'||s==='Galeria'){
+  const product=s==='Produtos',items=product?d.PRODUTOS:d.GALERIA
+  button(main,'+ Adicionar',()=>{
+   items.unshift(product?{id:'p-'+Date.now(),nome:'',cat:d.CATEGORIAS[1]||'',desc:'',precoRef:0,foto:''}:{rotulo:'',url:'',alt:'',foto:''})
+   changed();draw();$('details').open=true
+  })
+  items.forEach((p,i)=>{
+   const card=el(main,'article'),box=el(card,'details')
+   const summary=el(box,'summary',(i+1)+' · '+(p.nome||p.rotulo||'Novo'))
+   for(const [k,t] of Object.entries(product?{nome:'Nome',cat:'Categoria',desc:'Descrição',precoRef:'Preço de referência (R$)',foto:'Foto'}:{rotulo:'Legenda',url:'Link HTTPS',alt:'Descrição da imagem',foto:'Foto'}))
+    field(box,p,k,t,k==='foto'?'photo':k==='precoRef'?'price':'text')
+   box.oninput=()=>summary.textContent=(i+1)+' · '+(p.nome||p.rotulo||'Novo')
+   const bar=el(box,'nav')
+   for(const step of [-1,1])if(items[i+step])button(bar,step<0?'↑ Subir':'↓ Descer',()=>{
+    items.splice(i,1);items.splice(i+step,0,p);changed();draw()
+   })
+   button(bar,'Remover',()=>{if(confirm('Remover este item?')){items.splice(i,1);changed();draw()}})
+  })
+ }else{
+  for(const [id,f] of Object.entries(d.campos))if(f[0]===s)
+   field(main,f,2,({src:'Imagem',alt:'Descrição da imagem','data-ir':'Categoria de destino',texto:'Texto'})[f[1]]+' · '+id,f[1]==='src'?'photo':'text')
+ }
+}
+menu.onchange=()=>{draw();scrollTo(0,0)}
+</script></html>
